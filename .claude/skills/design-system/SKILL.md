@@ -4,11 +4,11 @@ description: Apply the Bloq.X brand design system to the app. Use when restyling
 ---
 # Design system
 
-Source: `design-system/` (git submodule of `bloqit/BLOQ.X-Brand-Design-System`) once connected. Until then `docs/DESIGN.md` holds hand-copied tokens. The repo wins over the doc.
+Source: `app/design/tokens.css` and `app/design/Inter-Variable.woff2`, a snapshot of `bloqit/BLOQ.X-Brand-Design-System` (commit in `app/design/SOURCE.txt`). Refresh with `tools/sync-design.sh <clone path>`. Docs: `docs/DESIGN.md`.
 
 ## Steps
 1. Read the design-system repo: tokens (colour, type, spacing, radius), components, logos, icons.
-2. Put the real tokens in one CSS block of `app/index.html` as variables (`--orange-600`, `--n-900`, ...). No hex codes elsewhere.
+2. Load `app/design/tokens.css`. Use its variables, written `var(--color\.brand\.orange)`. No hex codes elsewhere.
 3. Replace `app/icons/*` and `assets/bloqx-icon.png` with the repo's logo files if they are sharper. Never redraw a logo.
 4. Update `docs/DESIGN.md`: remove "hand-copied", list what came from the repo.
 5. Check light and dark themes, `prefers-reduced-motion`, contrast (text 4.5:1), tap targets 44 px or more.
