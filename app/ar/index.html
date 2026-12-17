@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050609">
+<title>Bloq.X Shop AR</title>
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="stylesheet" href="../design/tokens.css">
+<style>
+@font-face{font-family:Inter;src:url(../design/Inter-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--or:var(--color\.brand\.orange,#ef4a23);--g0:var(--color\.neutral\.950,#050609);--g9:var(--color\.neutral\.900,#16171a);--g8:var(--color\.neutral\.800,#2d2e30);--g4:var(--color\.neutral\.400,#9d9ea1);--g5:var(--color\.neutral\.50,#f3f3f5);--ok:#19ff8c;--action:var(--color\.neutral\.50,#f3f3f5);--action-fg:var(--color\.neutral\.950,#050609)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--g0);color:var(--g5);font:400 16px/1.5 Inter,system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#ui{position:fixed;inset:0;pointer-events:none;display:flex;flex-direction:column;justify-content:flex-start;gap:10px;padding:max(12px,env(safe-area-inset-top)) 12px max(14px,env(safe-area-inset-bottom))}
+#ui>*{pointer-events:auto}
+.glass{background:rgba(22,23,26,.62);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.14);border-radius:20px}
+#top{display:flex;gap:10px;align-items:center}
+#close{width:44px;height:44px;border-radius:50%;font-size:22px;line-height:1;padding:0;flex:none}
+#steps{display:flex;gap:6px;flex:1;justify-content:center;padding:8px 10px;font-size:12px;font-weight:600}
+#steps span{padding:4px 10px;border-radius:99px;color:var(--g4)}
+#steps span.on{background:var(--or);color:#fff}
+#steps span.done{color:var(--g5)}
+#mid{align-self:center;text-align:center;padding:10px 16px;max-width:92%;font-size:15px;pointer-events:none}
+#bar{margin-top:auto;display:flex;flex-direction:column;gap:10px;align-items:center}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+button{font:600 16px/1 Inter,system-ui,sans-serif;min-height:48px;min-width:48px;padding:0 20px;border-radius:99px;color:var(--g5);cursor:pointer;background:rgba(22,23,26,.72);border:1px solid rgba(255,255,255,.18);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 6px 16px rgba(0,0,0,.35);transition:transform .08s,box-shadow .08s}
+button:active{transform:translateY(1px) scale(.985);box-shadow:inset 0 2px 6px rgba(0,0,0,.4)}
+button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+button[disabled]{opacity:.45;pointer-events:none}
+button.main{min-height:58px;padding:0 34px;font-size:18px;color:var(--action-fg);border:1px solid rgba(0,0,0,.25);background:linear-gradient(180deg,color-mix(in srgb,var(--action) 70%,#fff) 0%,var(--action) 40%,color-mix(in srgb,var(--action) 80%,#000) 100%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.7),0 8px 22px rgba(0,0,0,.35),0 2px 4px rgba(0,0,0,.4)}
+.hide{display:none!important}
+#start,#quote{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(ellipse at 80% 0,rgba(239,74,35,.22),transparent 55%),var(--g0);pointer-events:auto;z-index:5}
+#quote{background:rgba(5,6,9,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.card{width:min(440px,100%);padding:26px;display:flex;flex-direction:column;gap:14px}
+.card h1,.card h2{margin:0;font-size:28px;line-height:1.2;font-weight:600}
+.card p{margin:0;color:var(--g4)}
+.logo{width:64px;height:64px;border-radius:16px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:6px 16px;margin:0}
+.kv dt{color:var(--g4)}.kv dd{margin:0;font-weight:600;text-align:right}
+.small{font-size:13px;color:var(--g4)}
+a.link{color:var(--g5)}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="ui">
+  <div id="top" class="hide"><button id="close" aria-label="Close">&times;</button><div id="steps" class="glass" aria-label="Steps"><span id="s0">Scan</span><span id="s1">Place</span><span id="s2">Fill</span><span id="s3">Bloq.X it</span></div></div>
+  <div id="mid" class="glass hide" role="status" aria-live="polite"></div>
+  <div id="bar" class="hide">
+    <div class="row" id="adj" class="hide">
+      <button id="rotL" aria-label="Turn left">&#8634;</button><button id="rotR" aria-label="Turn right">&#8635;</button>
+      <button id="less" aria-label="Remove a module">&minus; Module</button><button id="more" aria-label="Add a module">+ Module</button>
+      <button id="move">Move</button>
+    </div>
+    <button id="main" class="main">Here</button>
+  </div>
+
+  <section id="start"><div class="card glass">
+    <img class="logo" src="../icons/icon-192.png" alt="Bloq.X">
+    <h1>See the shelf in your real shop</h1>
+    <p>Point your phone at the floor. Place a Bloq.X smart shelf. Walk around it.</p>
+    <button id="goAR" class="main hide">Start AR</button>
+    <button id="goQL" class="main hide">View in your room (iPhone)</button>
+    <button id="goPrev" class="main hide">Open 3D preview</button>
+    <p class="small" id="arNote"></p>
+    <p class="small"><a class="link" href="../index.html">Use the photo planner instead</a></p>
+  </div></section>
+
+  <section id="quote" class="hide"><div class="card glass">
+    <h2>Your Bloq.X shop</h2>
+    <dl class="kv" id="qv"></dl>
+    <p class="small">Indicative only. Parcels shown are an illustration (80% of slots, demo value). Bloq.it will confirm the price.</p>
+    <div class="row"><button id="qCopy">Copy summary</button><button id="qBack">Back</button></div>
+  </div></section>
+</div>
+<script src="../vendor/three.min.js"></script>
+<script src="../vendor/RoomEnvironment.js"></script>
+<script src="../vendor/fflate.min.js"></script>
+<script src="../vendor/USDZExporter.js"></script>
+<script src="ar.js"></script>
+</body>
+</html>

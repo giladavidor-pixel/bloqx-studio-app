@@ -1,0 +1,25 @@
+# Publishes app/ to GitHub Pages so phones get a real https link (needed for Android WebXR and iPhone AR Quick Look).
+# Runs only when started by hand: Actions > "Publish test link" > Run workflow. Anyone with the link can open the page.
+name: Publish test link
+on: workflow_dispatch
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app
+      - id: deploy
+        uses: actions/deploy-pages@v4

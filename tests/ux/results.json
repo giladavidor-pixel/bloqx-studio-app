@@ -1,0 +1,2430 @@
+{
+ "generated": "2026-12-16T15:52:09.813Z",
+ "runs": [
+  {
+   "flow": "A-closet-default",
+   "persona": "A shop owner (first time)",
+   "device": "iphone",
+   "cpu": 1,
+   "screens": [
+    {
+     "controls": 5,
+     "words": 29,
+     "small": 4,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 8,
+     "contrastFails": 1,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Demo. No account is checked and nothing \" 4.03 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Sign in with your Bloq.it account"
+     ],
+     "textSample": "Photo | Floor | Design | Result | Bloq.X Shop View | See smart shelves in your own shop. | Sign in with your Bloq.it account | Demo. No account is checked and nothing is sent.",
+     "screen": "sign-in"
+    },
+    {
+     "controls": 9,
+     "words": 138,
+     "small": 6,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "My shop 227x40",
+      "Add logo 93x40"
+     ],
+     "overlaps": [],
+     "contrastChecked": 24,
+     "contrastFails": 3,
+     "contrastMin": 4.3,
+     "contrastFailList": [
+      "span.num \"Step 1\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 2\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 3\" 4.3 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Add a photo or short video of your shop ",
+      "Try the demo room",
+      "Try AR on your phone (beta)",
+      "My shop",
+      "Add logo"
+     ],
+     "textSample": "Photo | Floor | Design | Result | See smart shelves in your own shop. | One photo. One minute. A layout you can change by hand. | Add a photo or short video of your shop | Tap to take a photo or choose one. On a computer you can also drop a file here. | Try the demo room | Try AR on your phone (beta) | HOW IT WORKS | Step 1 | Take a photo | Stand at the entrance. Get the floor and the back wall in the picture. | Step 2 | Mark the floor | Drag four dots to the floor corners. Type the width and depth. | Step 3 | See your shelves | We place the shelves. Drag them to change. Get your numbers. | Shop name | Add logo | This page opens only for people it is shared with. Sign-in with a Bloq.it account comes with the full app.",
+     "screen": "photo"
+    },
+    {
+     "controls": 12,
+     "words": 90,
+     "small": 11,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "Add a photo 107x42",
+      "4 176x40",
+      "3 176x40",
+      "Left 52x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 20,
+     "contrastFails": 0,
+     "contrastMin": 6.89,
+     "contrastFailList": [],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Add a photo",
+      "4",
+      "3",
+      "Left",
+      "Back",
+      "Right",
+      "2.8",
+      "Build my layout"
+     ],
+     "textSample": "Photo | Floor | Design | Result | 1 | 2 | 3 | 4 | Add a photo | Mark the floor | Drag the four dots to the corners of the floor. Dots can sit outside the photo. | ORDER | 1 far left · 2 far right · 3 near right · 4 near left | SIZE OF THE MARKED FLOOR | Width m | Depth m | WHERE ARE THE WALLS? | Left | Back | Right | CEILING HEIGHT, FOR THE 3D VIEW | Height m | Check: the white grid should lie flat on the floor. The ghost figure is 1.75 m tall. | Build my layout",
+     "screen": "floor"
+    },
+    {
+     "controls": 14,
+     "words": 83,
+     "small": 13,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "Add a photo 107x42",
+      "Show before 111x32",
+      "Move around 114x32",
+      "Shelf 600, tall 118x32"
+     ],
+     "overlaps": [
+      "Add a photo / Move around",
+      "Add a photo / Drop-off box",
+      "Show before / Move around"
+     ],
+     "contrastChecked": 22,
+     "contrastFails": 0,
+     "contrastMin": 5.82,
+     "contrastFailList": [],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Add a photo",
+      "Show before",
+      "Move around",
+      "Shelf 600, tall",
+      "Shelf 300, tall",
+      "Shelf 600, low",
+      "Shelf 300, low",
+      "Drop-off box",
+      "Approve and see my result",
+      "More options for the layout"
+     ],
+     "textSample": "Photo | Floor | Design | Result | Add a photo | Show before | Move around | Place your shelves | Drag a shelf, or tap it and use the arrows. Each shelf stands on the marked floor. Press OK when it sits right. | ADD A SHELF | Shelf 600, tall | Shelf 300, tall | Shelf 600, low | Shelf 300, low | Drop-off box | 240 | parcel slots | 0 / 7 | shelves approved | Every shelf can be reached. Green is the space to stand. | Approve and see my result | More options for the layout",
+     "screen": "design"
+    },
+    {
+     "controls": 10,
+     "words": 232,
+     "small": 5,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "How we got these numbers 328x24"
+     ],
+     "overlaps": [],
+     "contrastChecked": 71,
+     "contrastFails": 4,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Parcel slots per idea.\" 4.03 (<4.5, 12px, gradient bg, approx)",
+      "em \"Throughput\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Income\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Labour saved\" 4.3 (<4.5, 11px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Generate the report (PDF)",
+      "How we got these numbers",
+      "Order online",
+      "Copy summary",
+      "Change the design",
+      "Play the story"
+     ],
+     "textSample": "Photo | Floor | Design | Result | Your shop | Smart shelves on a 4.0 × 3.0 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 384 | Maximum | 456 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+     "screen": "result"
+    }
+   ],
+   "timings": {
+    "signIn_to_photo": 265,
+    "photo_to_floor": 300,
+    "floor_to_design": 892,
+    "design_to_result": 525
+   },
+   "actions": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 1
+   },
+   "notes": [
+    "design buttons: Add a photo / Show before / Move around / Shelf 600, tall / Shelf 300, tall / Shelf 600, low / Shelf 300, low / Drop-off box / Approve and see my result /  /  /  /  /  /  /  /  /  /  /  / "
+   ],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 2,
+    "drags": 0,
+    "typed": 0,
+    "files": 1,
+    "total": 3
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 7,
+    "items": 7,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 1,
+    "total": 4
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 4.0 × 3.0 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 384 | Maximum | 456 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 3,
+    "files": 1,
+    "drags": 0,
+    "typed": 0,
+    "total": 4,
+    "screensIncludingSignIn": 5
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  },
+  {
+   "flow": "A-closet-guided",
+   "persona": "A shop owner (first time)",
+   "device": "iphone",
+   "cpu": 1,
+   "screens": [
+    {
+     "controls": 5,
+     "words": 29,
+     "small": 4,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 8,
+     "contrastFails": 1,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Demo. No account is checked and nothing \" 4.03 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Sign in with your Bloq.it account"
+     ],
+     "textSample": "Photo | Floor | Design | Result | Bloq.X Shop View | See smart shelves in your own shop. | Sign in with your Bloq.it account | Demo. No account is checked and nothing is sent.",
+     "screen": "sign-in"
+    },
+    {
+     "controls": 9,
+     "words": 138,
+     "small": 6,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "My shop 227x40",
+      "Add logo 93x40"
+     ],
+     "overlaps": [],
+     "contrastChecked": 24,
+     "contrastFails": 3,
+     "contrastMin": 4.3,
+     "contrastFailList": [
+      "span.num \"Step 1\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 2\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 3\" 4.3 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Add a photo or short video of your shop ",
+      "Try the demo room",
+      "Try AR on your phone (beta)",
+      "My shop",
+      "Add logo"
+     ],
+     "textSample": "Photo | Floor | Design | Result | See smart shelves in your own shop. | One photo. One minute. A layout you can change by hand. | Add a photo or short video of your shop | Tap to take a photo or choose one. On a computer you can also drop a file here. | Try the demo room | Try AR on your phone (beta) | HOW IT WORKS | Step 1 | Take a photo | Stand at the entrance. Get the floor and the back wall in the picture. | Step 2 | Mark the floor | Drag four dots to the floor corners. Type the width and depth. | Step 3 | See your shelves | We place the shelves. Drag them to change. Get your numbers. | Shop name | Add logo | This page opens only for people it is shared with. Sign-in with a Bloq.it account comes with the full app.",
+     "screen": "photo"
+    },
+    {
+     "controls": 12,
+     "words": 90,
+     "small": 11,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "Add a photo 107x42",
+      "4 176x40",
+      "3 176x40",
+      "Left 52x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 20,
+     "contrastFails": 0,
+     "contrastMin": 6.89,
+     "contrastFailList": [],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Add a photo",
+      "4",
+      "3",
+      "Left",
+      "Back",
+      "Right",
+      "2.8",
+      "Build my layout"
+     ],
+     "textSample": "Photo | Floor | Design | Result | 1 | 2 | 3 | 4 | Add a photo | Mark the floor | Drag the four dots to the corners of the floor. Dots can sit outside the photo. | ORDER | 1 far left · 2 far right · 3 near right · 4 near left | SIZE OF THE MARKED FLOOR | Width m | Depth m | WHERE ARE THE WALLS? | Left | Back | Right | CEILING HEIGHT, FOR THE 3D VIEW | Height m | Check: the white grid should lie flat on the floor. The ghost figure is 1.75 m tall. | Build my layout",
+     "screen": "floor"
+    },
+    {
+     "controls": 14,
+     "words": 83,
+     "small": 13,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "Add a photo 107x42",
+      "Show before 111x32",
+      "Move around 114x32",
+      "Shelf 600, tall 118x32"
+     ],
+     "overlaps": [
+      "Add a photo / Move around",
+      "Add a photo / Drop-off box",
+      "Show before / Move around"
+     ],
+     "contrastChecked": 22,
+     "contrastFails": 0,
+     "contrastMin": 5.82,
+     "contrastFailList": [],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Add a photo",
+      "Show before",
+      "Move around",
+      "Shelf 600, tall",
+      "Shelf 300, tall",
+      "Shelf 600, low",
+      "Shelf 300, low",
+      "Drop-off box",
+      "Approve and see my result",
+      "More options for the layout"
+     ],
+     "textSample": "Photo | Floor | Design | Result | Add a photo | Show before | Move around | Place your shelves | Drag a shelf, or tap it and use the arrows. Each shelf stands on the marked floor. Press OK when it sits right. | ADD A SHELF | Shelf 600, tall | Shelf 300, tall | Shelf 600, low | Shelf 300, low | Drop-off box | 180 | parcel slots | 0 / 5 | shelves approved | Every shelf can be reached. Green is the space to stand. | Approve and see my result | More options for the layout",
+     "screen": "design"
+    },
+    {
+     "controls": 10,
+     "words": 219,
+     "small": 5,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "How we got these numbers 328x24"
+     ],
+     "overlaps": [],
+     "contrastChecked": 70,
+     "contrastFails": 4,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Parcel slots per idea.\" 4.03 (<4.5, 12px, gradient bg, approx)",
+      "em \"Throughput\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Income\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Labour saved\" 4.3 (<4.5, 11px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Generate the report (PDF)",
+      "How we got these numbers",
+      "Order online",
+      "Copy summary",
+      "Change the design",
+      "Play the story"
+     ],
+     "textSample": "Photo | Floor | Design | Result | Your shop | Smart shelves on a 3.0 × 2.0 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 180 | parcels on the shelves at once | THROUGHPUT | 72 | parcels a day estimate | INCOME | €270 | a month · €3,240 a year estimate | LABOUR SAVED | 15 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 180 | Balanced | 228 | Maximum | 228 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t5 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t4 | Electronic divider with guide light\t150 | Slots\t180 | Shelves\t30 | Shelf frontage\t3.0 m | Linear shelf length\t18.0 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+     "screen": "result"
+    }
+   ],
+   "timings": {
+    "signIn_to_photo": 278,
+    "photo_to_floor": 234,
+    "floor_to_design": 799,
+    "design_to_result": 574
+   },
+   "actions": {
+    "taps": 3,
+    "drags": 4,
+    "typed": 2,
+    "files": 1
+   },
+   "notes": [
+    "design buttons: Add a photo / Show before / Move around / Shelf 600, tall / Shelf 300, tall / Shelf 600, low / Shelf 300, low / Drop-off box / Approve and see my result /  /  /  /  /  /  /  /  /  /  /  / "
+   ],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 2,
+    "drags": 4,
+    "typed": 2,
+    "files": 1,
+    "total": 9
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 5,
+    "items": 5,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 3,
+    "drags": 4,
+    "typed": 2,
+    "files": 1,
+    "total": 10
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 3.0 × 2.0 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 180 | parcels on the shelves at once | THROUGHPUT | 72 | parcels a day estimate | INCOME | €270 | a month · €3,240 a year estimate | LABOUR SAVED | 15 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 180 | Balanced | 228 | Maximum | 228 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t5 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t4 | Electronic divider with guide light\t150 | Slots\t180 | Shelves\t30 | Shelf frontage\t3.0 m | Linear shelf length\t18.0 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 180 | parcels on the shelves at once | THROUGHPUT | 72 | parcels a day estimate | INCOME | €270 | a month · €3,240 a year estimate | LABOUR SAVED | 15 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 3,
+    "files": 1,
+    "drags": 4,
+    "typed": 2,
+    "total": 10,
+    "screensIncludingSignIn": 5
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  },
+  {
+   "flow": "A-room-default",
+   "persona": "A shop owner (first time)",
+   "device": "iphone",
+   "cpu": 1,
+   "screens": [
+    {
+     "controls": 5,
+     "words": 29,
+     "small": 4,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 8,
+     "contrastFails": 1,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Demo. No account is checked and nothing \" 4.03 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Sign in with your Bloq.it account"
+     ],
+     "textSample": "Photo | Floor | Design | Result | Bloq.X Shop View | See smart shelves in your own shop. | Sign in with your Bloq.it account | Demo. No account is checked and nothing is sent.",
+     "screen": "sign-in"
+    },
+    {
+     "controls": 9,
+     "words": 138,
+     "small": 6,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "My shop 227x40",
+      "Add logo 93x40"
+     ],
+     "overlaps": [],
+     "contrastChecked": 24,
+     "contrastFails": 3,
+     "contrastMin": 4.3,
+     "contrastFailList": [
+      "span.num \"Step 1\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 2\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 3\" 4.3 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Add a photo or short video of your shop ",
+      "Try the demo room",
+      "Try AR on your phone (beta)",
+      "My shop",
+      "Add logo"
+     ],
+     "textSample": "Photo | Floor | Design | Result | See smart shelves in your own shop. | One photo. One minute. A layout you can change by hand. | Add a photo or short video of your shop | Tap to take a photo or choose one. On a computer you can also drop a file here. | Try the demo room | Try AR on your phone (beta) | HOW IT WORKS | Step 1 | Take a photo | Stand at the entrance. Get the floor and the back wall in the picture. | Step 2 | Mark the floor | Drag four dots to the floor corners. Type the width and depth. | Step 3 | See your shelves | We place the shelves. Drag them to change. Get your numbers. | Shop name | Add logo | This page opens only for people it is shared with. Sign-in with a Bloq.it account comes with the full app.",
+     "screen": "photo"
+    },
+    {
+     "controls": 12,
+     "words": 90,
+     "small": 11,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "Add a photo 107x42",
+      "4 176x40",
+      "3 176x40",
+      "Left 52x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 20,
+     "contrastFails": 0,
+     "contrastMin": 6.89,
+     "contrastFailList": [],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Add a photo",
+      "4",
+      "3",
+      "Left",
+      "Back",
+      "Right",
+      "2.8",
+      "Build my layout"
+     ],
+     "textSample": "Photo | Floor | Design | Result | 1 | 2 | 3 | 4 | Add a photo | Mark the floor | Drag the four dots to the corners of the floor. Dots can sit outside the photo. | ORDER | 1 far left · 2 far right · 3 near right · 4 near left | SIZE OF THE MARKED FLOOR | Width m | Depth m | WHERE ARE THE WALLS? | Left | Back | Right | CEILING HEIGHT, FOR THE 3D VIEW | Height m | Check: the white grid should lie flat on the floor. The ghost figure is 1.75 m tall. | Build my layout",
+     "screen": "floor"
+    },
+    {
+     "controls": 14,
+     "words": 83,
+     "small": 13,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "Add a photo 107x42",
+      "Show before 111x32",
+      "Move around 114x32",
+      "Shelf 600, tall 118x32"
+     ],
+     "overlaps": [
+      "Add a photo / Move around",
+      "Add a photo / Drop-off box",
+      "Show before / Move around"
+     ],
+     "contrastChecked": 22,
+     "contrastFails": 0,
+     "contrastMin": 5.82,
+     "contrastFailList": [],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Add a photo",
+      "Show before",
+      "Move around",
+      "Shelf 600, tall",
+      "Shelf 300, tall",
+      "Shelf 600, low",
+      "Shelf 300, low",
+      "Drop-off box",
+      "Approve and see my result",
+      "More options for the layout"
+     ],
+     "textSample": "Photo | Floor | Design | Result | Add a photo | Show before | Move around | Place your shelves | Drag a shelf, or tap it and use the arrows. Each shelf stands on the marked floor. Press OK when it sits right. | ADD A SHELF | Shelf 600, tall | Shelf 300, tall | Shelf 600, low | Shelf 300, low | Drop-off box | 240 | parcel slots | 0 / 7 | shelves approved | Every shelf can be reached. Green is the space to stand. | Approve and see my result | More options for the layout",
+     "screen": "design"
+    },
+    {
+     "controls": 10,
+     "words": 232,
+     "small": 5,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "How we got these numbers 328x24"
+     ],
+     "overlaps": [],
+     "contrastChecked": 71,
+     "contrastFails": 4,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Parcel slots per idea.\" 4.03 (<4.5, 12px, gradient bg, approx)",
+      "em \"Throughput\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Income\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Labour saved\" 4.3 (<4.5, 11px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Generate the report (PDF)",
+      "How we got these numbers",
+      "Order online",
+      "Copy summary",
+      "Change the design",
+      "Play the story"
+     ],
+     "textSample": "Photo | Floor | Design | Result | Your shop | Smart shelves on a 4.0 × 3.0 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 384 | Maximum | 456 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+     "screen": "result"
+    }
+   ],
+   "timings": {
+    "signIn_to_photo": 236,
+    "photo_to_floor": 304,
+    "floor_to_design": 843,
+    "design_to_result": 329
+   },
+   "actions": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 1
+   },
+   "notes": [
+    "design buttons: Add a photo / Show before / Move around / Shelf 600, tall / Shelf 300, tall / Shelf 600, low / Shelf 300, low / Drop-off box / Approve and see my result /  /  /  /  /  /  /  /  /  /  /  / "
+   ],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 2,
+    "drags": 0,
+    "typed": 0,
+    "files": 1,
+    "total": 3
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 7,
+    "items": 7,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 1,
+    "total": 4
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 4.0 × 3.0 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 384 | Maximum | 456 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 3,
+    "files": 1,
+    "drags": 0,
+    "typed": 0,
+    "total": 4,
+    "screensIncludingSignIn": 5
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  },
+  {
+   "flow": "A-room-guided",
+   "persona": "A shop owner (first time)",
+   "device": "iphone",
+   "cpu": 1,
+   "screens": [
+    {
+     "controls": 5,
+     "words": 29,
+     "small": 4,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 8,
+     "contrastFails": 1,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Demo. No account is checked and nothing \" 4.03 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Sign in with your Bloq.it account"
+     ],
+     "textSample": "Photo | Floor | Design | Result | Bloq.X Shop View | See smart shelves in your own shop. | Sign in with your Bloq.it account | Demo. No account is checked and nothing is sent.",
+     "screen": "sign-in"
+    },
+    {
+     "controls": 9,
+     "words": 138,
+     "small": 6,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "My shop 227x40",
+      "Add logo 93x40"
+     ],
+     "overlaps": [],
+     "contrastChecked": 24,
+     "contrastFails": 3,
+     "contrastMin": 4.3,
+     "contrastFailList": [
+      "span.num \"Step 1\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 2\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 3\" 4.3 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Add a photo or short video of your shop ",
+      "Try the demo room",
+      "Try AR on your phone (beta)",
+      "My shop",
+      "Add logo"
+     ],
+     "textSample": "Photo | Floor | Design | Result | See smart shelves in your own shop. | One photo. One minute. A layout you can change by hand. | Add a photo or short video of your shop | Tap to take a photo or choose one. On a computer you can also drop a file here. | Try the demo room | Try AR on your phone (beta) | HOW IT WORKS | Step 1 | Take a photo | Stand at the entrance. Get the floor and the back wall in the picture. | Step 2 | Mark the floor | Drag four dots to the floor corners. Type the width and depth. | Step 3 | See your shelves | We place the shelves. Drag them to change. Get your numbers. | Shop name | Add logo | This page opens only for people it is shared with. Sign-in with a Bloq.it account comes with the full app.",
+     "screen": "photo"
+    },
+    {
+     "controls": 12,
+     "words": 90,
+     "small": 11,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "Add a photo 107x42",
+      "4 176x40",
+      "3 176x40",
+      "Left 52x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 20,
+     "contrastFails": 0,
+     "contrastMin": 6.89,
+     "contrastFailList": [],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Add a photo",
+      "4",
+      "3",
+      "Left",
+      "Back",
+      "Right",
+      "2.8",
+      "Build my layout"
+     ],
+     "textSample": "Photo | Floor | Design | Result | 1 | 2 | 3 | 4 | Add a photo | Mark the floor | Drag the four dots to the corners of the floor. Dots can sit outside the photo. | ORDER | 1 far left · 2 far right · 3 near right · 4 near left | SIZE OF THE MARKED FLOOR | Width m | Depth m | WHERE ARE THE WALLS? | Left | Back | Right | CEILING HEIGHT, FOR THE 3D VIEW | Height m | Check: the white grid should lie flat on the floor. The ghost figure is 1.75 m tall. | Build my layout",
+     "screen": "floor"
+    },
+    {
+     "controls": 14,
+     "words": 83,
+     "small": 13,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "Add a photo 107x42",
+      "Show before 111x32",
+      "Move around 114x32",
+      "Shelf 600, tall 118x32"
+     ],
+     "overlaps": [
+      "Add a photo / Move around",
+      "Add a photo / Drop-off box",
+      "Show before / Move around"
+     ],
+     "contrastChecked": 22,
+     "contrastFails": 0,
+     "contrastMin": 5.82,
+     "contrastFailList": [],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Add a photo",
+      "Show before",
+      "Move around",
+      "Shelf 600, tall",
+      "Shelf 300, tall",
+      "Shelf 600, low",
+      "Shelf 300, low",
+      "Drop-off box",
+      "Approve and see my result",
+      "More options for the layout"
+     ],
+     "textSample": "Photo | Floor | Design | Result | Add a photo | Show before | Move around | Place your shelves | Drag a shelf, or tap it and use the arrows. Each shelf stands on the marked floor. Press OK when it sits right. | ADD A SHELF | Shelf 600, tall | Shelf 300, tall | Shelf 600, low | Shelf 300, low | Drop-off box | 204 | parcel slots | 0 / 6 | shelves approved | Every shelf can be reached. Green is the space to stand. | Approve and see my result | More options for the layout",
+     "screen": "design"
+    },
+    {
+     "controls": 10,
+     "words": 232,
+     "small": 5,
+     "smallList": [
+      "Photo 61x32",
+      "Floor 56x32",
+      "Design 69x32",
+      "Result 64x32",
+      "How we got these numbers 328x24"
+     ],
+     "overlaps": [],
+     "contrastChecked": 71,
+     "contrastFails": 4,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Parcel slots per idea.\" 4.03 (<4.5, 12px, gradient bg, approx)",
+      "em \"Throughput\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Income\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Labour saved\" 4.3 (<4.5, 11px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "Photo",
+      "Floor",
+      "Design",
+      "Result",
+      "Generate the report (PDF)",
+      "How we got these numbers",
+      "Order online",
+      "Copy summary",
+      "Change the design",
+      "Play the story"
+     ],
+     "textSample": "Photo | Floor | Design | Result | Your shop | Smart shelves on a 3.5 × 2.5 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 204 | parcels on the shelves at once | THROUGHPUT | 82 | parcels a day estimate | INCOME | €306 | a month · €3,672 a year estimate | LABOUR SAVED | 17 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 204 | Balanced | 324 | Maximum | 372 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t5 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t5 | Electronic divider with guide light\t168 | Slots\t204 | Shelves\t36 | Shelf frontage\t3.3 m | Linear shelf length\t19.8 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+     "screen": "result"
+    }
+   ],
+   "timings": {
+    "signIn_to_photo": 258,
+    "photo_to_floor": 219,
+    "floor_to_design": 862,
+    "design_to_result": 363
+   },
+   "actions": {
+    "taps": 3,
+    "drags": 4,
+    "typed": 2,
+    "files": 1
+   },
+   "notes": [
+    "design buttons: Add a photo / Show before / Move around / Shelf 600, tall / Shelf 300, tall / Shelf 600, low / Shelf 300, low / Drop-off box / Approve and see my result /  /  /  /  /  /  /  /  /  /  /  / "
+   ],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 2,
+    "drags": 4,
+    "typed": 2,
+    "files": 1,
+    "total": 9
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 6,
+    "items": 6,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 3,
+    "drags": 4,
+    "typed": 2,
+    "files": 1,
+    "total": 10
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 3.5 × 2.5 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 204 | parcels on the shelves at once | THROUGHPUT | 82 | parcels a day estimate | INCOME | €306 | a month · €3,672 a year estimate | LABOUR SAVED | 17 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 204 | Balanced | 324 | Maximum | 372 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t5 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t5 | Electronic divider with guide light\t168 | Slots\t204 | Shelves\t36 | Shelf frontage\t3.3 m | Linear shelf length\t19.8 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 204 | parcels on the shelves at once | THROUGHPUT | 82 | parcels a day estimate | INCOME | €306 | a month · €3,672 a year estimate | LABOUR SAVED | 17 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 3,
+    "files": 1,
+    "drags": 4,
+    "typed": 2,
+    "total": 10,
+    "screensIncludingSignIn": 5
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  },
+  {
+   "flow": "B-demo",
+   "persona": "B Bloq.it salesperson",
+   "device": "desktop",
+   "cpu": 1,
+   "screens": [
+    {
+     "controls": 5,
+     "words": 31,
+     "small": 4,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 13,
+     "contrastFails": 1,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Demo. No account is checked and nothing \" 4.03 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Sign in with your Bloq.it account"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | Bloq.X Shop View | See smart shelves in your own shop. | Sign in with your Bloq.it account | Demo. No account is checked and nothing is sent.",
+     "screen": "sign-in"
+    },
+    {
+     "controls": 9,
+     "words": 140,
+     "small": 6,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32",
+      "My shop 749x40",
+      "Add logo 93x40"
+     ],
+     "overlaps": [],
+     "contrastChecked": 29,
+     "contrastFails": 3,
+     "contrastMin": 4.3,
+     "contrastFailList": [
+      "span.num \"Step 1\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 2\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 3\" 4.3 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Add a photo or short video of your shop ",
+      "Try the demo room",
+      "Try AR on your phone (beta)",
+      "My shop",
+      "Add logo"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | See smart shelves in your own shop. | One photo. One minute. A layout you can change by hand. | Add a photo or short video of your shop | Tap to take a photo or choose one. On a computer you can also drop a file here. | Try the demo room | Try AR on your phone (beta) | HOW IT WORKS | Step 1 | Take a photo | Stand at the entrance. Get the floor and the back wall in the picture. | Step 2 | Mark the floor | Drag four dots to the floor corners. Type the width and depth. | Step 3 | See your shelves | We place the shelves. Drag them to change. Get your numbers. | Shop name | Add logo | This page opens only for people it is shared with. Sign-in with a Bloq.it account comes with the full app.",
+     "screen": "photo"
+    },
+    {
+     "controls": 12,
+     "words": 92,
+     "small": 11,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32",
+      "Add a photo 107x42",
+      "4 157x40",
+      "3.5 157x40",
+      "Left 52x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 25,
+     "contrastFails": 0,
+     "contrastMin": 4.99,
+     "contrastFailList": [],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Add a photo",
+      "4",
+      "3.5",
+      "Left",
+      "Back",
+      "Right",
+      "2.8",
+      "Build my layout"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | 1 | 2 | 3 | 4 | Add a photo | Mark the floor | Drag the four dots to the corners of the floor. Dots can sit outside the photo. | ORDER | 1 far left · 2 far right · 3 near right · 4 near left | SIZE OF THE MARKED FLOOR | Width m | Depth m | WHERE ARE THE WALLS? | Left | Back | Right | CEILING HEIGHT, FOR THE 3D VIEW | Height m | Check: the white grid should lie flat on the floor. The ghost figure is 1.75 m tall. | Build my layout",
+     "screen": "floor"
+    },
+    {
+     "controls": 14,
+     "words": 85,
+     "small": 13,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32",
+      "Add a photo 107x42",
+      "Show before 111x32",
+      "Move around 114x32",
+      "Shelf 600, tall 118x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 27,
+     "contrastFails": 0,
+     "contrastMin": 4.99,
+     "contrastFailList": [],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Add a photo",
+      "Show before",
+      "Move around",
+      "Shelf 600, tall",
+      "Shelf 300, tall",
+      "Shelf 600, low",
+      "Shelf 300, low",
+      "Drop-off box",
+      "Approve and see my result",
+      "More options for the layout"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | Add a photo | Show before | Move around | Place your shelves | Drag a shelf, or tap it and use the arrows. Each shelf stands on the marked floor. Press OK when it sits right. | ADD A SHELF | Shelf 600, tall | Shelf 300, tall | Shelf 600, low | Shelf 300, low | Drop-off box | 240 | parcel slots | 0 / 7 | shelves approved | Every shelf can be reached. Green is the space to stand. | Approve and see my result | More options for the layout",
+     "screen": "design"
+    },
+    {
+     "controls": 10,
+     "words": 234,
+     "small": 5,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32",
+      "How we got these numbers 858x24"
+     ],
+     "overlaps": [],
+     "contrastChecked": 76,
+     "contrastFails": 4,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Parcel slots per idea.\" 4.03 (<4.5, 12px, gradient bg, approx)",
+      "em \"Throughput\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Income\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Labour saved\" 4.3 (<4.5, 11px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Generate the report (PDF)",
+      "How we got these numbers",
+      "Order online",
+      "Copy summary",
+      "Change the design",
+      "Play the story"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | Your shop | Smart shelves on a 4.0 × 3.5 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 456 | Maximum | 528 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+     "screen": "result"
+    }
+   ],
+   "timings": {
+    "signIn_to_photo": 409,
+    "photo_to_floor": 709,
+    "floor_to_design": 887,
+    "design_to_result": 446,
+    "result_to_story": 505
+   },
+   "actions": {
+    "taps": 7,
+    "drags": 0,
+    "typed": 0,
+    "files": 0
+   },
+   "notes": [
+    "design buttons: Add a photo / Show before / Move around / Shelf 600, tall / Shelf 300, tall / Shelf 600, low / Shelf 300, low / Drop-off box / Approve and see my result /  /  /  /  /  /  /  /  /  /  /  / "
+   ],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3.5"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 0,
+    "total": 3
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 7,
+    "items": 7,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 4,
+    "drags": 0,
+    "typed": 0,
+    "files": 0,
+    "total": 4
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 4.0 × 3.5 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 456 | Maximum | 528 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 4,
+    "files": 0,
+    "drags": 0,
+    "typed": 0,
+    "total": 4,
+    "screensIncludingSignIn": 5
+   },
+   "pdf": {
+    "downloaded": true,
+    "ms": 63
+   },
+   "orderOnlineMsg": "Demo. No order was sent. Ordering comes with the full app.",
+   "actionsB": {
+    "totalWithPdfQuoteStory": 7
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  },
+  {
+   "flow": "C-demo",
+   "persona": "C ops reviewer",
+   "device": "desktop",
+   "cpu": 1,
+   "screens": [
+    {
+     "controls": 5,
+     "words": 31,
+     "small": 4,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 13,
+     "contrastFails": 1,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Demo. No account is checked and nothing \" 4.03 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Sign in with your Bloq.it account"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | Bloq.X Shop View | See smart shelves in your own shop. | Sign in with your Bloq.it account | Demo. No account is checked and nothing is sent.",
+     "screen": "sign-in"
+    },
+    {
+     "controls": 9,
+     "words": 140,
+     "small": 6,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32",
+      "My shop 749x40",
+      "Add logo 93x40"
+     ],
+     "overlaps": [],
+     "contrastChecked": 29,
+     "contrastFails": 3,
+     "contrastMin": 4.3,
+     "contrastFailList": [
+      "span.num \"Step 1\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 2\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 3\" 4.3 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Add a photo or short video of your shop ",
+      "Try the demo room",
+      "Try AR on your phone (beta)",
+      "My shop",
+      "Add logo"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | See smart shelves in your own shop. | One photo. One minute. A layout you can change by hand. | Add a photo or short video of your shop | Tap to take a photo or choose one. On a computer you can also drop a file here. | Try the demo room | Try AR on your phone (beta) | HOW IT WORKS | Step 1 | Take a photo | Stand at the entrance. Get the floor and the back wall in the picture. | Step 2 | Mark the floor | Drag four dots to the floor corners. Type the width and depth. | Step 3 | See your shelves | We place the shelves. Drag them to change. Get your numbers. | Shop name | Add logo | This page opens only for people it is shared with. Sign-in with a Bloq.it account comes with the full app.",
+     "screen": "photo"
+    },
+    {
+     "controls": 12,
+     "words": 92,
+     "small": 11,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32",
+      "Add a photo 107x42",
+      "4 157x40",
+      "3.5 157x40",
+      "Left 52x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 25,
+     "contrastFails": 0,
+     "contrastMin": 4.99,
+     "contrastFailList": [],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Add a photo",
+      "4",
+      "3.5",
+      "Left",
+      "Back",
+      "Right",
+      "2.8",
+      "Build my layout"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | 1 | 2 | 3 | 4 | Add a photo | Mark the floor | Drag the four dots to the corners of the floor. Dots can sit outside the photo. | ORDER | 1 far left · 2 far right · 3 near right · 4 near left | SIZE OF THE MARKED FLOOR | Width m | Depth m | WHERE ARE THE WALLS? | Left | Back | Right | CEILING HEIGHT, FOR THE 3D VIEW | Height m | Check: the white grid should lie flat on the floor. The ghost figure is 1.75 m tall. | Build my layout",
+     "screen": "floor"
+    },
+    {
+     "controls": 14,
+     "words": 85,
+     "small": 13,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32",
+      "Add a photo 107x42",
+      "Show before 111x32",
+      "Move around 114x32",
+      "Shelf 600, tall 118x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 27,
+     "contrastFails": 0,
+     "contrastMin": 4.99,
+     "contrastFailList": [],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Add a photo",
+      "Show before",
+      "Move around",
+      "Shelf 600, tall",
+      "Shelf 300, tall",
+      "Shelf 600, low",
+      "Shelf 300, low",
+      "Drop-off box",
+      "Approve and see my result",
+      "More options for the layout"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | Add a photo | Show before | Move around | Place your shelves | Drag a shelf, or tap it and use the arrows. Each shelf stands on the marked floor. Press OK when it sits right. | ADD A SHELF | Shelf 600, tall | Shelf 300, tall | Shelf 600, low | Shelf 300, low | Drop-off box | 240 | parcel slots | 0 / 7 | shelves approved | Every shelf can be reached. Green is the space to stand. | Approve and see my result | More options for the layout",
+     "screen": "design"
+    },
+    {
+     "controls": 10,
+     "words": 234,
+     "small": 5,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32",
+      "How we got these numbers 858x24"
+     ],
+     "overlaps": [],
+     "contrastChecked": 76,
+     "contrastFails": 4,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Parcel slots per idea.\" 4.03 (<4.5, 12px, gradient bg, approx)",
+      "em \"Throughput\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Income\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Labour saved\" 4.3 (<4.5, 11px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Generate the report (PDF)",
+      "How we got these numbers",
+      "Order online",
+      "Copy summary",
+      "Change the design",
+      "Play the story"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | Your shop | Smart shelves on a 4.0 × 3.5 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 456 | Maximum | 528 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+     "screen": "result"
+    }
+   ],
+   "timings": {
+    "signIn_to_photo": 285,
+    "photo_to_floor": 754,
+    "floor_to_design": 899,
+    "design_to_result": 412
+   },
+   "actions": {
+    "taps": 5,
+    "drags": 0,
+    "typed": 0,
+    "files": 0
+   },
+   "notes": [],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3.5"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 0,
+    "total": 3
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 7,
+    "items": 7,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 4,
+    "drags": 0,
+    "typed": 0,
+    "files": 0,
+    "total": 4
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 4.0 × 3.5 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 456 | Maximum | 528 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 4,
+    "files": 0,
+    "drags": 0,
+    "typed": 0,
+    "total": 4,
+    "screensIncludingSignIn": 5
+   },
+   "consistency": {
+    "capacityTile": 240,
+    "slotsQuote": 240,
+    "shelves": 42,
+    "dividers": 198,
+    "essential": 240,
+    "balanced": 456,
+    "maximum": 528,
+    "slotsEqualsDividersPlusShelves": true,
+    "tileEqualsQuote": true
+   },
+   "shownPrice": "Price per bundle\t€125 | Total indicative\t€125  ; Total indicative\t€125 | How we got these numbers ",
+   "howWeGot": "How we got these numbers | Slots in use % | Days a parcel waits | Open days a month | Income per parcel € | Seconds saved per parcel | Price per bundle € | Shelf modules per bundle | Estimates to test, not measured. Parcels a day = slots × share in use ÷ days a parcel waits.",
+   "pdf": {
+    "bytes": 116185,
+    "name": "shop-bloqx-proposal.pdf",
+    "text": " Bloq.X 2026-12-16 Shop View | Proposal Page 1 of 2 Your shop Smart shelves | 4.0 x 3.5 m floor | 7 shelf modules BEFORE Parcels on the floor (illustration) AFTER Every parcel in its own lit slot CAPACITY THROUGHPUT INCOME LABOUR SAVED 240 96 EUR 360 20 h parcels on the shelves at once parcels a day (estimate) a month. EUR 4,320 a year (estimate) staff time a month (estimate) Bloq.X by Bloq.it | Concept proposal. Estimates are not measured. Layout is confirmed on site. Bloq.X 2026-12-16 Shop View | Proposal Page 2 of 2 Your quote Your shop | 2026-12-16 ITEM DETAIL QTY YOUR INVESTMENT Shelf module 600 600 x 356 x 1800 mm, 6 shelves 6 Shelf module 300 Electronic divider 300 x 356 x 1800 mm, 6 shelves with guide light 1 198 EUR 125 1 bundle x EUR 125 Side cover row ends, 7 mm 2 1 bundle = 10 shelf modules + 1 camera Front cover joints, 68 mm 6 Indicative. Final price confirmed by Bloq.it. Slots 240 | Shelves 42 | Shelf frontage 3.9 m | Space to stand 1200 mm WHAT YOU GET Capacity 240 parcels Throughput 96 parcels a day Income EUR 360 a month HOW WE ESTIMATED Throughput = slots x 80% in use / 2 days a parcel waits. Labour saved 20 h a month Income = parcels a month (25 open days) x EUR 0.15 per parcel. Throughput, income and labour saved are estimates. Labour saved = parcels a month x 30 seconds per parcel. Bloq.X by Bloq.it | Concept proposal. Estimates are not measured. Layout is confirmed on site. ",
+    "pages": 2
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  },
+  {
+   "flow": "D-closet-desktop",
+   "persona": "(extra) closet on laptop",
+   "device": "desktop",
+   "cpu": 1,
+   "screens": [
+    {
+     "controls": 5,
+     "words": 31,
+     "small": 4,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 13,
+     "contrastFails": 1,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Demo. No account is checked and nothing \" 4.03 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Sign in with your Bloq.it account"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | Bloq.X Shop View | See smart shelves in your own shop. | Sign in with your Bloq.it account | Demo. No account is checked and nothing is sent.",
+     "screen": "sign-in"
+    },
+    {
+     "controls": 9,
+     "words": 140,
+     "small": 6,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32",
+      "My shop 749x40",
+      "Add logo 93x40"
+     ],
+     "overlaps": [],
+     "contrastChecked": 29,
+     "contrastFails": 3,
+     "contrastMin": 4.3,
+     "contrastFailList": [
+      "span.num \"Step 1\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 2\" 4.3 (<4.5, 12px, gradient bg, approx)",
+      "span.num \"Step 3\" 4.3 (<4.5, 12px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Add a photo or short video of your shop ",
+      "Try the demo room",
+      "Try AR on your phone (beta)",
+      "My shop",
+      "Add logo"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | See smart shelves in your own shop. | One photo. One minute. A layout you can change by hand. | Add a photo or short video of your shop | Tap to take a photo or choose one. On a computer you can also drop a file here. | Try the demo room | Try AR on your phone (beta) | HOW IT WORKS | Step 1 | Take a photo | Stand at the entrance. Get the floor and the back wall in the picture. | Step 2 | Mark the floor | Drag four dots to the floor corners. Type the width and depth. | Step 3 | See your shelves | We place the shelves. Drag them to change. Get your numbers. | Shop name | Add logo | This page opens only for people it is shared with. Sign-in with a Bloq.it account comes with the full app.",
+     "screen": "photo"
+    },
+    {
+     "controls": 12,
+     "words": 92,
+     "small": 11,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32",
+      "Add a photo 107x42",
+      "4 157x40",
+      "3 157x40",
+      "Left 52x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 25,
+     "contrastFails": 0,
+     "contrastMin": 4.99,
+     "contrastFailList": [],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Add a photo",
+      "4",
+      "3",
+      "Left",
+      "Back",
+      "Right",
+      "2.8",
+      "Build my layout"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | 1 | 2 | 3 | 4 | Add a photo | Mark the floor | Drag the four dots to the corners of the floor. Dots can sit outside the photo. | ORDER | 1 far left · 2 far right · 3 near right · 4 near left | SIZE OF THE MARKED FLOOR | Width m | Depth m | WHERE ARE THE WALLS? | Left | Back | Right | CEILING HEIGHT, FOR THE 3D VIEW | Height m | Check: the white grid should lie flat on the floor. The ghost figure is 1.75 m tall. | Build my layout",
+     "screen": "floor"
+    },
+    {
+     "controls": 14,
+     "words": 85,
+     "small": 13,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32",
+      "Add a photo 107x42",
+      "Show before 111x32",
+      "Move around 114x32",
+      "Shelf 600, tall 118x32"
+     ],
+     "overlaps": [],
+     "contrastChecked": 27,
+     "contrastFails": 0,
+     "contrastMin": 4.99,
+     "contrastFailList": [],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Add a photo",
+      "Show before",
+      "Move around",
+      "Shelf 600, tall",
+      "Shelf 300, tall",
+      "Shelf 600, low",
+      "Shelf 300, low",
+      "Drop-off box",
+      "Approve and see my result",
+      "More options for the layout"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | Add a photo | Show before | Move around | Place your shelves | Drag a shelf, or tap it and use the arrows. Each shelf stands on the marked floor. Press OK when it sits right. | ADD A SHELF | Shelf 600, tall | Shelf 300, tall | Shelf 600, low | Shelf 300, low | Drop-off box | 240 | parcel slots | 0 / 7 | shelves approved | Every shelf can be reached. Green is the space to stand. | Approve and see my result | More options for the layout",
+     "screen": "design"
+    },
+    {
+     "controls": 10,
+     "words": 234,
+     "small": 5,
+     "smallList": [
+      "1Photo 77x32",
+      "2Floor 75x32",
+      "3Design 87x32",
+      "4Result 83x32",
+      "How we got these numbers 858x24"
+     ],
+     "overlaps": [],
+     "contrastChecked": 76,
+     "contrastFails": 4,
+     "contrastMin": 4.03,
+     "contrastFailList": [
+      "p.cap \"Parcel slots per idea.\" 4.03 (<4.5, 12px, gradient bg, approx)",
+      "em \"Throughput\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Income\" 4.3 (<4.5, 11px, gradient bg, approx)",
+      "em \"Labour saved\" 4.3 (<4.5, 11px, gradient bg, approx)"
+     ],
+     "controlLabels": [
+      "1Photo",
+      "2Floor",
+      "3Design",
+      "4Result",
+      "Generate the report (PDF)",
+      "How we got these numbers",
+      "Order online",
+      "Copy summary",
+      "Change the design",
+      "Play the story"
+     ],
+     "textSample": "Shop View | 1Photo | 2Floor | 3Design | 4Result | Your shop | Smart shelves on a 4.0 × 3.0 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 384 | Maximum | 456 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+     "screen": "result"
+    }
+   ],
+   "timings": {
+    "signIn_to_photo": 301,
+    "photo_to_floor": 409,
+    "floor_to_design": 947,
+    "design_to_result": 482
+   },
+   "actions": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 1
+   },
+   "notes": [
+    "design buttons: Add a photo / Show before / Move around / Shelf 600, tall / Shelf 300, tall / Shelf 600, low / Shelf 300, low / Drop-off box / Approve and see my result /  /  /  /  /  /  /  /  /  /  /  / "
+   ],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 2,
+    "drags": 0,
+    "typed": 0,
+    "files": 1,
+    "total": 3
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 7,
+    "items": 7,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 1,
+    "total": 4
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 4.0 × 3.0 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 384 | Maximum | 456 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 3,
+    "files": 1,
+    "drags": 0,
+    "typed": 0,
+    "total": 4,
+    "screensIncludingSignIn": 5
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  },
+  {
+   "flow": "A-closet-default",
+   "persona": "A shop owner (first time)",
+   "device": "iphone",
+   "cpu": 4,
+   "screens": [],
+   "timings": {
+    "signIn_to_photo": 454,
+    "photo_to_floor": 579,
+    "floor_to_design": 1010,
+    "design_to_result": 920
+   },
+   "actions": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 1
+   },
+   "notes": [
+    "design buttons: Add a photo / Show before / Move around / Shelf 600, tall / Shelf 300, tall / Shelf 600, low / Shelf 300, low / Drop-off box / Approve and see my result /  /  /  /  /  /  /  /  /  /  /  / "
+   ],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 2,
+    "drags": 0,
+    "typed": 0,
+    "files": 1,
+    "total": 3
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 7,
+    "items": 7,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 1,
+    "total": 4
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 4.0 × 3.0 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 384 | Maximum | 456 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 3,
+    "files": 1,
+    "drags": 0,
+    "typed": 0,
+    "total": 4,
+    "screensIncludingSignIn": 5
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  },
+  {
+   "flow": "A-closet-guided",
+   "persona": "A shop owner (first time)",
+   "device": "iphone",
+   "cpu": 4,
+   "screens": [],
+   "timings": {
+    "signIn_to_photo": 488,
+    "photo_to_floor": 558,
+    "floor_to_design": 1125,
+    "design_to_result": 1012
+   },
+   "actions": {
+    "taps": 3,
+    "drags": 4,
+    "typed": 2,
+    "files": 1
+   },
+   "notes": [
+    "design buttons: Add a photo / Show before / Move around / Shelf 600, tall / Shelf 300, tall / Shelf 600, low / Shelf 300, low / Drop-off box / Approve and see my result /  /  /  /  /  /  /  /  /  /  /  / "
+   ],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 2,
+    "drags": 4,
+    "typed": 2,
+    "files": 1,
+    "total": 9
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 5,
+    "items": 5,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 3,
+    "drags": 4,
+    "typed": 2,
+    "files": 1,
+    "total": 10
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 3.0 × 2.0 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 180 | parcels on the shelves at once | THROUGHPUT | 72 | parcels a day estimate | INCOME | €270 | a month · €3,240 a year estimate | LABOUR SAVED | 15 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 180 | Balanced | 228 | Maximum | 228 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t5 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t4 | Electronic divider with guide light\t150 | Slots\t180 | Shelves\t30 | Shelf frontage\t3.0 m | Linear shelf length\t18.0 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 180 | parcels on the shelves at once | THROUGHPUT | 72 | parcels a day estimate | INCOME | €270 | a month · €3,240 a year estimate | LABOUR SAVED | 15 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 3,
+    "files": 1,
+    "drags": 4,
+    "typed": 2,
+    "total": 10,
+    "screensIncludingSignIn": 5
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/divider.glb",
+    "/models/m300-900.glb"
+   ]
+  },
+  {
+   "flow": "A-room-default",
+   "persona": "A shop owner (first time)",
+   "device": "iphone",
+   "cpu": 4,
+   "screens": [],
+   "timings": {
+    "signIn_to_photo": 461,
+    "photo_to_floor": 476,
+    "floor_to_design": 1196,
+    "design_to_result": 778
+   },
+   "actions": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 1
+   },
+   "notes": [
+    "design buttons: Add a photo / Show before / Move around / Shelf 600, tall / Shelf 300, tall / Shelf 600, low / Shelf 300, low / Drop-off box / Approve and see my result /  /  /  /  /  /  /  /  /  /  /  / "
+   ],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 2,
+    "drags": 0,
+    "typed": 0,
+    "files": 1,
+    "total": 3
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 7,
+    "items": 7,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 1,
+    "total": 4
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 4.0 × 3.0 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 384 | Maximum | 456 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 3,
+    "files": 1,
+    "drags": 0,
+    "typed": 0,
+    "total": 4,
+    "screensIncludingSignIn": 5
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  },
+  {
+   "flow": "A-room-guided",
+   "persona": "A shop owner (first time)",
+   "device": "iphone",
+   "cpu": 4,
+   "screens": [],
+   "timings": {
+    "signIn_to_photo": 512,
+    "photo_to_floor": 501,
+    "floor_to_design": 1127,
+    "design_to_result": 669
+   },
+   "actions": {
+    "taps": 3,
+    "drags": 4,
+    "typed": 2,
+    "files": 1
+   },
+   "notes": [
+    "design buttons: Add a photo / Show before / Move around / Shelf 600, tall / Shelf 300, tall / Shelf 600, low / Shelf 300, low / Drop-off box / Approve and see my result /  /  /  /  /  /  /  /  /  /  /  / "
+   ],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 2,
+    "drags": 4,
+    "typed": 2,
+    "files": 1,
+    "total": 9
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 6,
+    "items": 6,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 3,
+    "drags": 4,
+    "typed": 2,
+    "files": 1,
+    "total": 10
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 3.5 × 2.5 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 204 | parcels on the shelves at once | THROUGHPUT | 82 | parcels a day estimate | INCOME | €306 | a month · €3,672 a year estimate | LABOUR SAVED | 17 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 204 | Balanced | 324 | Maximum | 372 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t5 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t5 | Electronic divider with guide light\t168 | Slots\t204 | Shelves\t36 | Shelf frontage\t3.3 m | Linear shelf length\t19.8 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 204 | parcels on the shelves at once | THROUGHPUT | 82 | parcels a day estimate | INCOME | €306 | a month · €3,672 a year estimate | LABOUR SAVED | 17 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 3,
+    "files": 1,
+    "drags": 4,
+    "typed": 2,
+    "total": 10,
+    "screensIncludingSignIn": 5
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  },
+  {
+   "flow": "B-demo",
+   "persona": "B Bloq.it salesperson",
+   "device": "desktop",
+   "cpu": 4,
+   "screens": [],
+   "timings": {
+    "signIn_to_photo": 634,
+    "photo_to_floor": 1216,
+    "floor_to_design": 1341,
+    "design_to_result": 1054,
+    "result_to_story": 980
+   },
+   "actions": {
+    "taps": 7,
+    "drags": 0,
+    "typed": 0,
+    "files": 0
+   },
+   "notes": [
+    "design buttons: Add a photo / Show before / Move around / Shelf 600, tall / Shelf 300, tall / Shelf 600, low / Shelf 300, low / Drop-off box / Approve and see my result /  /  /  /  /  /  /  /  /  /  /  / "
+   ],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3.5"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 0,
+    "total": 3
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 7,
+    "items": 7,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 4,
+    "drags": 0,
+    "typed": 0,
+    "files": 0,
+    "total": 4
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 4.0 × 3.5 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 456 | Maximum | 528 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 4,
+    "files": 0,
+    "drags": 0,
+    "typed": 0,
+    "total": 4,
+    "screensIncludingSignIn": 5
+   },
+   "pdf": {
+    "downloaded": true,
+    "ms": 160
+   },
+   "orderOnlineMsg": "Demo. No order was sent. Ordering comes with the full app.",
+   "actionsB": {
+    "totalWithPdfQuoteStory": 7
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  },
+  {
+   "flow": "C-demo",
+   "persona": "C ops reviewer",
+   "device": "desktop",
+   "cpu": 4,
+   "screens": [],
+   "timings": {
+    "signIn_to_photo": 651,
+    "photo_to_floor": 1280,
+    "floor_to_design": 1079,
+    "design_to_result": 910
+   },
+   "actions": {
+    "taps": 5,
+    "drags": 0,
+    "typed": 0,
+    "files": 0
+   },
+   "notes": [],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3.5"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 0,
+    "total": 3
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 7,
+    "items": 7,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 4,
+    "drags": 0,
+    "typed": 0,
+    "files": 0,
+    "total": 4
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 4.0 × 3.5 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 456 | Maximum | 528 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 4,
+    "files": 0,
+    "drags": 0,
+    "typed": 0,
+    "total": 4,
+    "screensIncludingSignIn": 5
+   },
+   "consistency": {
+    "capacityTile": 240,
+    "slotsQuote": 240,
+    "shelves": 42,
+    "dividers": 198,
+    "essential": 240,
+    "balanced": 456,
+    "maximum": 528,
+    "slotsEqualsDividersPlusShelves": true,
+    "tileEqualsQuote": true
+   },
+   "shownPrice": "Price per bundle\t€125 | Total indicative\t€125  ; Total indicative\t€125 | How we got these numbers ",
+   "howWeGot": "How we got these numbers | Slots in use % | Days a parcel waits | Open days a month | Income per parcel € | Seconds saved per parcel | Price per bundle € | Shelf modules per bundle | Estimates to test, not measured. Parcels a day = slots × share in use ÷ days a parcel waits.",
+   "pdf": {
+    "bytes": 117503,
+    "name": "shop-bloqx-proposal.pdf",
+    "text": " Bloq.X 2026-12-16 Shop View | Proposal Page 1 of 2 Your shop Smart shelves | 4.0 x 3.5 m floor | 7 shelf modules BEFORE Parcels on the floor (illustration) AFTER Every parcel in its own lit slot CAPACITY THROUGHPUT INCOME LABOUR SAVED 240 96 EUR 360 20 h parcels on the shelves at once parcels a day (estimate) a month. EUR 4,320 a year (estimate) staff time a month (estimate) Bloq.X by Bloq.it | Concept proposal. Estimates are not measured. Layout is confirmed on site. Bloq.X 2026-12-16 Shop View | Proposal Page 2 of 2 Your quote Your shop | 2026-12-16 ITEM DETAIL QTY YOUR INVESTMENT Shelf module 600 600 x 356 x 1800 mm, 6 shelves 6 Shelf module 300 Electronic divider 300 x 356 x 1800 mm, 6 shelves with guide light 1 198 EUR 125 1 bundle x EUR 125 Side cover row ends, 7 mm 2 1 bundle = 10 shelf modules + 1 camera Front cover joints, 68 mm 6 Indicative. Final price confirmed by Bloq.it. Slots 240 | Shelves 42 | Shelf frontage 3.9 m | Space to stand 1200 mm WHAT YOU GET Capacity 240 parcels Throughput 96 parcels a day Income EUR 360 a month HOW WE ESTIMATED Throughput = slots x 80% in use / 2 days a parcel waits. Labour saved 20 h a month Income = parcels a month (25 open days) x EUR 0.15 per parcel. Throughput, income and labour saved are estimates. Labour saved = parcels a month x 30 seconds per parcel. Bloq.X by Bloq.it | Concept proposal. Estimates are not measured. Layout is confirmed on site. ",
+    "pages": 2
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  },
+  {
+   "flow": "D-closet-desktop",
+   "persona": "(extra) closet on laptop",
+   "device": "desktop",
+   "cpu": 4,
+   "screens": [],
+   "timings": {
+    "signIn_to_photo": 620,
+    "photo_to_floor": 870,
+    "floor_to_design": 1221,
+    "design_to_result": 878
+   },
+   "actions": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 1
+   },
+   "notes": [
+    "design buttons: Add a photo / Show before / Move around / Shelf 600, tall / Shelf 300, tall / Shelf 600, low / Shelf 300, low / Drop-off box / Approve and see my result /  /  /  /  /  /  /  /  /  /  /  / "
+   ],
+   "firstPaintToSignIn": true,
+   "floorDefault": {
+    "camOK": true,
+    "nextDisabled": false,
+    "W": "4",
+    "D": "3"
+   },
+   "floorFinal": {
+    "camOK": true,
+    "nextDisabled": false
+   },
+   "actionsToFirstValue": {
+    "taps": 2,
+    "drags": 0,
+    "typed": 0,
+    "files": 1,
+    "total": 3
+   },
+   "screensToFirstValue": 3,
+   "layout": {
+    "shelves": 7,
+    "items": 7,
+    "conflicts": 0,
+    "option": "essential"
+   },
+   "actionsToResult": {
+    "taps": 3,
+    "drags": 0,
+    "typed": 0,
+    "files": 1,
+    "total": 4
+   },
+   "screensToResult": 5,
+   "result": {
+    "text": "Your shop | Smart shelves on a 4.0 × 3.0 m floor. | Before · illustration | After | Generate the report (PDF) | CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate | Every slot | has its own guide light | No | drop-off box in the layout | 50 in 5 min | parcels put away demo value | To measure | share of handovers automated | Three ideas for this floor | Essential | 240 | Balanced | 384 | Maximum | 456 | Parcel slots per idea. | Your quote | Module 600 · 600 × 356 × 1800 mm · 6 shelves\t6 | Module 300 · 300 × 356 × 1800 mm · 6 shelves\t1 | Side cover · 7 × 356 × 1800 mm\t2 | Front cover (joint) · 68 × 7 × 1800 mm\t6 | Electronic divider with guide light\t198 | Slots\t240 | Shelves\t42 | Shelf frontage\t3.9 m | Linear shelf length\t23.4 m | Space to stand\t1200 mm | Bundles · 10 shelf modules + 1 camera\t1 | Price per bundle\t€125 | Total indicative\t€125 | How we got these numbers | Order online | Copy summary | Change the design | Concept view. Shelf sizes are the current Shop modules. Final layout is confirmed on site. | See it in action | Watch your parcels move from the floor onto the new shelves. | Play the story",
+    "tiles": "CAPACITY | 240 | parcels on the shelves at once | THROUGHPUT | 96 | parcels a day estimate | INCOME | €360 | a month · €4,320 a year estimate | LABOUR SAVED | 20 h | staff time a month estimate",
+    "marked": 6
+   },
+   "stepsTotal": {
+    "taps": 3,
+    "files": 1,
+    "drags": 0,
+    "typed": 0,
+    "total": 4,
+    "screensIncludingSignIn": 5
+   },
+   "errors": [],
+   "http404": [
+    "/models/m600-1800.glb",
+    "/models/m300-1800.glb",
+    "/models/m600-900.glb",
+    "/models/m300-900.glb",
+    "/models/divider.glb"
+   ]
+  }
+ ],
+ "probes": {
+  "stepsBeforeSignIn": {
+   "screenAfterClickingResult": "sign-in",
+   "stepButtonsVisible": true,
+   "explanation": "none shown"
+  },
+  "wrongFile": {
+   "screen": "photo",
+   "message": "Could not open “x.txt”. Use a JPG or PNG photo."
+  },
+  "designBeforePhoto": {
+   "screen": "photo"
+  },
+  "floorWidth0": {
+   "nextDisabled": false,
+   "newTextVsBefore": "no new text"
+  },
+  "floorWidth40": {
+   "nextDisabled": false,
+   "camOK": true,
+   "warning": "see text sample"
+  },
+  "floorCrossedDots": {
+   "nextDisabled": true,
+   "camOK": false,
+   "textHasProblemHint": true,
+   "screenshotKey": "iphone-probe-floor-crossed"
+  },
+  "designConflict": {
+   "conflicts": 2,
+   "approveDisabled": false,
+   "messageSeen": "Shelves overlap",
+   "screenAfterApprove": "result"
+  },
+  "historyLength": 2,
+  "afterReload": {
+   "screen": "sign-in",
+   "resumeButtonVisible": false
+  }
+ },
+ "ar": {
+  "iphone": {
+   "controls": 2,
+   "words": 47,
+   "small": 1,
+   "smallList": [
+    "Use the photo planner instead 185x16"
+   ],
+   "overlaps": [],
+   "contrastChecked": 5,
+   "contrastFails": 0,
+   "contrastMin": 6.53,
+   "contrastFailList": [],
+   "controlLabels": [
+    "Open 3D preview",
+    "Use the photo planner instead"
+   ],
+   "textSample": "See the shelf in your real shop | Point your phone at the floor. Place a Bloq.X smart shelf. Walk around it. | Open 3D preview | AR needs Chrome on an Android phone with Google AR services. Here you can open the 3D preview. | Use the photo planner instead",
+   "canvas": true,
+   "errors": []
+  },
+  "desktop": {
+   "controls": 2,
+   "words": 47,
+   "small": 1,
+   "smallList": [
+    "Use the photo planner instead 185x16"
+   ],
+   "overlaps": [],
+   "contrastChecked": 5,
+   "contrastFails": 0,
+   "contrastMin": 6.53,
+   "contrastFailList": [],
+   "controlLabels": [
+    "Open 3D preview",
+    "Use the photo planner instead"
+   ],
+   "textSample": "See the shelf in your real shop | Point your phone at the floor. Place a Bloq.X smart shelf. Walk around it. | Open 3D preview | AR needs Chrome on an Android phone with Google AR services. Here you can open the 3D preview. | Use the photo planner instead",
+   "canvas": true,
+   "errors": []
+  }
+ }
+}

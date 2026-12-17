@@ -1,12 +1,21 @@
 {
   "name": "bloqx-app",
   "private": true,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "license": "UNLICENSED",
   "description": "Bloq.X Shop View and MegaPoint: see the solution in a photo of the real place",
   "scripts": {
     "start": "node tools/serve.js",
-    "test": "node tests/flow.test.js"
+    "test": "node tests/fixes.test.js && node tests/flow.test.js && node tests/video.test.js && node tests/ar.test.js && node tests/place.test.js && node tests/usdz.test.js",
+    "test:ar": "node tests/ar.test.js",
+    "test:video": "node tests/video.test.js",
+    "test:fixes": "node tests/fixes.test.js",
+    "test:usdz": "node tests/usdz.test.js",
+    "test:place": "node tests/place.test.js",
+    "test:ux": "node tests/ux/run.js",
+    "test:qa": "node tests/qa/run.js"
   },
-  "devDependencies": { "playwright": "^1.48.0" }
+  "devDependencies": {
+    "playwright": "^1.48.0"
+  }
 }

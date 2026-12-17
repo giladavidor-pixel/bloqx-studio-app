@@ -1,6 +1,6 @@
 // Offline cache for the installed app. Bump VERSION on every release.
-const VERSION = "bloqx-shop-view-0.2.0";
-const SHELL = ["index.html", "manifest.webmanifest", "vendor/three.min.js", "vendor/GLTFLoader.js", "vendor/RoomEnvironment.js", "vendor/jspdf.umd.min.js", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
+const VERSION = "bloqx-shop-view-0.6.0";
+const SHELL = ["index.html", "ar/index.html", "ar/ar.js", "design/tokens.css", "design/Inter-Variable.woff2", "manifest.webmanifest", "vendor/three.min.js", "vendor/GLTFLoader.js", "vendor/RoomEnvironment.js", "vendor/fflate.min.js", "vendor/USDZExporter.js", "vendor/jspdf.umd.min.js", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => null)))).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {

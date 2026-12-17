@@ -22,3 +22,13 @@
 - Do not redraw logos. Use `assets/bloqx-icon.png` or files from the design-system repo.
 - Few colours: orange plus neutrals. Green, red and blue only carry meaning.
 - Respect `prefers-reduced-motion`.
+
+## Connected to the design-system repo (16 Dec 2026)
+- Source: `bloqit/BLOQ.X-Brand-Design-System`, commit in `app/design/SOURCE.txt`.
+- Copied in: `app/design/tokens.css` (generated tokens), `app/design/Inter-Variable.woff2` (OFL licence beside it).
+- Update with `tools/sync-design.sh <path to your clone>`. Not a submodule: the repo is 199 MB and private, which would slow and break builds.
+- **Not yet applied to the app.** Decisions needed first:
+  1. Brand orange in the repo is **#EF4A23** (DS-022, approved). The app uses #EA580C. Switch to the repo value?
+  2. The repo says orange is brand expression only, not the main action colour (DS-012). Primary buttons are neutral graphite. The look Gilad asked for uses orange main buttons. Decide: follow the repo, or keep orange buttons as a product exception.
+  3. Logo V4.1-D (shown in the design portal) is "pending approval" and its files are not on `main` of the repo. Keep `assets/bloqx-icon.png` until it is approved.
+- Token names use dots, so in CSS write `var(--color\.brand\.orange)`.

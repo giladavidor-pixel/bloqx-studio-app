@@ -1,0 +1,592 @@
+/* Bloq.X Design System — generated from foundations/<foundation>/tokens.json by tools/generate-tokens.mjs — do not edit */
+:root, [data-theme="light"] {
+  --color\.neutral\.950: #050609; /* Soft Graphite neutral primitive, shade 950: the Dark baseline (DS-004, DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). Shared neutral primitive — Soft Graphite scale. */
+  --color\.neutral\.925: #0d0e12; /* Soft Graphite neutral primitive, shade 925 (DS-014). The parent-brand reference #0A0D11 (DS-006) is documented relative to this step (ΔE OKLab 0.008) and is not a token. Primitive only: no semantic role is assigned here (DS-015, Experimental). */
+  --color\.neutral\.900: #16171a; /* Soft Graphite neutral primitive, shade 900 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.neutral\.850: #202225; /* Soft Graphite neutral primitive, shade 850 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.neutral\.800: #2d2e30; /* Soft Graphite neutral primitive, shade 800 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.neutral\.750: #393a3d; /* Soft Graphite neutral primitive, shade 750 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.neutral\.700: #47484a; /* Soft Graphite neutral primitive, shade 700 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.neutral\.600: #626366; /* Soft Graphite neutral primitive, shade 600 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.neutral\.500: #7f8083; /* Soft Graphite neutral primitive, shade 500 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.neutral\.400: #9d9ea1; /* Soft Graphite neutral primitive, shade 400 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.neutral\.300: #bcbec1; /* Soft Graphite neutral primitive, shade 300 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.neutral\.200: #d6d7da; /* Soft Graphite neutral primitive, shade 200 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.neutral\.100: #e1e3e6; /* Soft Graphite neutral primitive, shade 100 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.neutral\.50: #f3f3f5; /* Soft Graphite neutral primitive, shade 50 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.neutral\.0: #ffffff; /* Soft Graphite neutral primitive, shade 0 (DS-014). Primitive only: no semantic role is assigned here (semantic mappings are DS-015, Experimental). */
+  --color\.black: #000000; /* Absolute black. Separate primitive outside the Soft Graphite scale (DS-005). Available as a primitive; not the default surface. */
+  --color\.background\.default: var(--color\.neutral\.50); /* Experimental (DS-015 Stage A pilot). Page or screen base plane. Light: color.neutral.50. Dark: color.neutral.950 (the Dark baseline, DS-004). Explicit value in both themes. Opaque for v1; alpha is deferred, not excluded. Not an approved foundation. */
+  --color\.text\.primary: var(--color\.neutral\.950); /* Experimental (DS-015 Stage A pilot). Main content text and icons. Light: color.neutral.950. Dark: color.neutral.50. Explicit value in both themes. Measured against color.background.default: 18.28:1 in Light and in Dark. Opaque for v1; alpha is deferred, not excluded. Not an approved foundation. */
+  --color\.surface\.default: var(--color\.neutral\.0); /* Experimental (DS-015 Stage A). Container at rest: card, panel, field. Light: color.neutral.0. Dark: color.neutral.900. Explicit value in both themes. Page-to-card tonal step is weak (1.11:1 Light, 1.13:1 Dark), so the card also relies on color.border.subtle. Opaque for v1; alpha is deferred, not excluded. Not an approved foundation. */
+  --color\.surface\.muted: var(--color\.neutral\.50); /* Experimental (DS-015 Stage A). Recessed area inside a container, such as a table header or code block. Light: color.neutral.50. Dark: color.neutral.925, darker than surface.default. Explicit value in both themes. Tonal step against surface.default is weak (1.11:1 Light, 1.08:1 Dark). Opaque for v1; alpha is deferred, not excluded. Not an approved foundation. */
+  --color\.surface\.raised: var(--color\.neutral\.0); /* Experimental (DS-015 Stage A). Popover, menu or modal surface. Light: color.neutral.0. Dark: color.neutral.850. Explicit value in both themes. Not an elevation solution: in Light it equals surface.default (1.00:1) and separates only through color.border.subtle; in Dark the step is 1.12:1. No shadow or elevation tokens exist yet. Opaque for v1; alpha is deferred, not excluded. Not an approved foundation. */
+  --color\.surface\.inverse: var(--color\.neutral\.900); /* Experimental (DS-015 Stage A). Container in the opposite theme, such as a tooltip or toast. Light: color.neutral.900. Dark: color.neutral.100. Explicit value in both themes. Pair its content with color.text.inverse (17.92:1 Light, 15.76:1 Dark). Opaque for v1; alpha is deferred, not excluded. Not an approved foundation. */
+  --color\.text\.secondary: var(--color\.neutral\.600); /* Experimental (DS-015 Stage A). Supporting content: metadata, helper text, labels. Light: color.neutral.600. Dark: color.neutral.400. Explicit value in both themes. Lowest measured ratio on Stage A surfaces: 5.42:1 Light, 5.95:1 Dark (needs 4.5:1). Not yet validated on selection backgrounds (Stage B). Opaque for v1; alpha is deferred, not excluded. Not an approved foundation. */
+  --color\.text\.disabled: var(--color\.neutral\.400); /* Experimental (DS-015 Stage A). Unavailable content. Light: color.neutral.400. Dark: color.neutral.600. Explicit value in both themes. Exempt from WCAG text contrast but faint: 2.68:1 Light, 2.98:1 Dark on surface.default. Kept pending component validation. Never the only explanation for an unavailable action. Opaque for v1; alpha is deferred, not excluded. Not an approved foundation. */
+  --color\.text\.inverse: var(--color\.neutral\.0); /* Experimental (DS-015 Stage A). Text and icons on color.surface.inverse. Light: color.neutral.0. Dark: color.neutral.950. Explicit value in both themes. Measured on surface.inverse: 17.92:1 Light, 15.76:1 Dark. Opaque for v1; alpha is deferred, not excluded. Not an approved foundation. */
+  --color\.border\.subtle: var(--color\.neutral\.200); /* Experimental (DS-015 Stage A). Decorative divider or container outline; it never identifies a control and has no WCAG contrast requirement. Light: color.neutral.200. Dark: color.neutral.750. Explicit value in both themes. On surface.default: 1.44:1 Light, 1.58:1 Dark. It is the only separation between a Light popover and its card, which is not an elevation solution. Opaque for v1; alpha is deferred, not excluded. Not an approved foundation. */
+  --color\.border\.control: var(--color\.neutral\.600); /* Experimental (DS-015 Stage A). Boundary that identifies a control, such as an input or checkbox; needs 3:1 against adjacent colors (WCAG 1.4.11). Light: color.neutral.600. Dark: color.neutral.500. Explicit value in both themes. Lowest measured ratio on Stage A surfaces: 5.42:1 Light, 4.04:1 Dark. Opaque for v1; alpha is deferred, not excluded. Not an approved foundation. */
+  --color\.action\.primary\.bg: var(--color\.neutral\.950); /* Experimental (DS-015 Stage B). Primary action fill; neutral by default (DS-012). Light: color.neutral.950. Dark: color.neutral.50. Explicit value in both themes. Pair with color.action.primary.fg (20.26:1 Light, 18.28:1 Dark). Component validation pending: default, hover, pressed, focus, disabled and loading states; touch and locker use. Not an approved foundation. */
+  --color\.action\.primary\.bg\.hover: var(--color\.neutral\.800); /* Experimental (DS-015 Stage B). Primary action hover fill, pointer only. Light: color.neutral.800. Dark: color.neutral.200. Explicit value in both themes. Step from the default fill: 1.49:1 Light, 1.30:1 Dark (weak in Dark). Never the only cue, and absent on lockers. Component validation pending. Not an approved foundation. */
+  --color\.action\.primary\.bg\.pressed: var(--color\.neutral\.700); /* Experimental (DS-015 Stage B). Primary action pressed fill; the only touch feedback on lockers. Light: color.neutral.700. Dark: color.neutral.300. Explicit value in both themes. Step from the default fill: 2.21:1 Light, 1.68:1 Dark. Validate with gloved use and in daylight on locker hardware. Not an approved foundation. */
+  --color\.action\.primary\.fg: var(--color\.neutral\.0); /* Experimental (DS-015 Stage B). Label and icon on color.action.primary.bg and its hover and pressed fills. Light: color.neutral.0. Dark: color.neutral.950. Explicit value in both themes. Lowest measured ratio: 9.16:1 Light, 10.88:1 Dark (needs 4.5:1). Not an approved foundation. */
+  --color\.action\.secondary\.bg: var(--color\.neutral\.200); /* Experimental (DS-015 Stage B). Secondary (Tonal) action fill; neutral. Light: color.neutral.200. Dark: color.neutral.750. Explicit value in both themes. Weak presence against surfaces: 1.44:1 on the Light card, 1.58:1 on the Dark card, as low as 1.30:1 and 1.40:1 on other surfaces. Icon-only or dense uses need a color.border.control outline at component level. Outline and Ghost variants are deferred. Not an approved foundation. */
+  --color\.action\.secondary\.bg\.hover: var(--color\.neutral\.300); /* Experimental (DS-015 Stage B). Tonal action hover fill, pointer only. Light: color.neutral.300. Dark: color.neutral.700. Explicit value in both themes. Step from the default fill: 1.29:1 Light, 1.24:1 Dark (the weakest state step). Never the only cue. Not reused for Outline or Ghost, which are deferred. Not an approved foundation. */
+  --color\.action\.secondary\.bg\.pressed: var(--color\.neutral\.400); /* Experimental (DS-015 Stage B). Tonal action pressed fill. Light: color.neutral.400. Dark: color.neutral.600. Explicit value in both themes. Step from the default fill: 1.86:1 Light, 1.89:1 Dark. Validate on locker hardware. Not an approved foundation. */
+  --color\.action\.secondary\.fg: var(--color\.neutral\.950); /* Experimental (DS-015 Stage B). Label and icon on color.action.secondary.bg and its hover and pressed fills. Light: color.neutral.950. Dark: color.neutral.50. Explicit value in both themes. Lowest measured ratio: 7.56:1 Light, 5.42:1 Dark (needs 4.5:1). Not an approved foundation. */
+  --color\.control\.checked\.bg: var(--color\.neutral\.950); /* Experimental (DS-015 Stage B). Fill of checked checkbox, radio and switch controls. Light: color.neutral.950. Dark: color.neutral.50. Explicit value in both themes. At least 14.39:1 against the Stage A surfaces (needs 3:1). The checked state must also show a mark or position, never color alone. Shares its shade with color.focus.ring, so it needs the 2px focus offset. Not an approved foundation. */
+  --color\.control\.checked\.fg: var(--color\.neutral\.0); /* Experimental (DS-015 Stage B). Check mark, radio dot or switch thumb on color.control.checked.bg. Light: color.neutral.0. Dark: color.neutral.950. Explicit value in both themes. Measured on the checked fill: 20.26:1 Light, 18.28:1 Dark (needs 3:1). Not an approved foundation. */
+  --color\.focus\.ring: var(--color\.neutral\.950); /* Experimental (DS-015 Stage B). Keyboard focus indicator. Light: color.neutral.950. Dark: color.neutral.50. Explicit value in both themes. At least 14.39:1 against the Stage A surfaces, and 3.37:1 Light, 3.56:1 Dark against color.border.control. Same shade as the primary and checked fills, so a 2px offset is required (Experimental baseline; 1.00:1 without it). Validate contrast, clipping in overflow containers and forced-colors behavior. Not an approved foundation. */
+  --color\.link\.fg: var(--color\.neutral\.950); /* Experimental (DS-015 Stage B). Inline link color. Light: color.neutral.950. Dark: color.neutral.50. Explicit value in both themes. Same shade as color.text.primary, so links are underlined by default (WCAG 1.4.1). Against color.text.secondary: 3.37:1 Light, 2.42:1 Dark. Hover needs a non-color change at component level. Not an approved foundation. */
+  --color\.brand\.orange: #ef4a23; /* Approved (DS-022, DS-008). Bloq Orange, shared by Bloq.it and Bloq.X: the Brand Accent. Primitive, theme-independent. Brand expression only: not a feedback color, not the primary interaction color (DS-012). Keep it visibly distinct from color.feedback.error.*. */
+  --color\.brand\.dark: #171c23; /* Approved (DS-022). Deep Dark Gray, the second primary brand color. Primitive, theme-independent. It is a brand value, not a Soft Graphite step: UI surfaces keep using the DS-014 neutral scale. */
+  --color\.crimson\.50: #fff4f4; /* Experimental (DS-023). Chromatic primitive crimson 50, generated in OKLCH from the approved crimson 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.crimson\.100: #ffd2d3; /* Experimental (DS-023). Chromatic primitive crimson 100, generated in OKLCH from the approved crimson 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.crimson\.200: #fdabaf; /* Experimental (DS-023). Chromatic primitive crimson 200, generated in OKLCH from the approved crimson 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.crimson\.300: #f58089; /* Experimental (DS-023). Chromatic primitive crimson 300, generated in OKLCH from the approved crimson 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.crimson\.400: #eb5367; /* Experimental (DS-023). Chromatic primitive crimson 400, generated in OKLCH from the approved crimson 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.crimson\.500: #d91e49; /* Approved base value (DS-022). Chromatic primitive crimson 500, the anchor of the crimson scale. Primitive only: no semantic role is assigned here. */
+  --color\.crimson\.600: #bc0039; /* Experimental (DS-023). Chromatic primitive crimson 600, generated in OKLCH from the approved crimson 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.crimson\.700: #98002d; /* Experimental (DS-023). Chromatic primitive crimson 700, generated in OKLCH from the approved crimson 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.crimson\.800: #750020; /* Experimental (DS-023). Chromatic primitive crimson 800, generated in OKLCH from the approved crimson 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.crimson\.900: #530014; /* Experimental (DS-023). Chromatic primitive crimson 900, generated in OKLCH from the approved crimson 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.crimson\.950: #310009; /* Experimental (DS-023). Chromatic primitive crimson 950, generated in OKLCH from the approved crimson 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.orange\.50: #fff5ed; /* Experimental (DS-023). Chromatic primitive orange 50, generated in OKLCH from the approved orange 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.orange\.100: #fce3d2; /* Experimental (DS-023). Chromatic primitive orange 100, generated in OKLCH from the approved orange 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.orange\.200: #fbcfb0; /* Experimental (DS-023). Chromatic primitive orange 200, generated in OKLCH from the approved orange 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.orange\.300: #f9b98a; /* Experimental (DS-023). Chromatic primitive orange 300, generated in OKLCH from the approved orange 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.orange\.400: #f6a466; /* Experimental (DS-023). Chromatic primitive orange 400, generated in OKLCH from the approved orange 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.orange\.500: #ee9145; /* Approved base value (DS-022). Chromatic primitive orange 500, the anchor of the orange scale. Primitive only: no semantic role is assigned here. */
+  --color\.orange\.600: #cb7428; /* Experimental (DS-023). Chromatic primitive orange 600, generated in OKLCH from the approved orange 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.orange\.700: #a1570f; /* Experimental (DS-023). Chromatic primitive orange 700, generated in OKLCH from the approved orange 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.orange\.800: #783d00; /* Experimental (DS-023). Chromatic primitive orange 800, generated in OKLCH from the approved orange 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.orange\.900: #4f2600; /* Experimental (DS-023). Chromatic primitive orange 900, generated in OKLCH from the approved orange 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.orange\.950: #260f00; /* Experimental (DS-023). Chromatic primitive orange 950, generated in OKLCH from the approved orange 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.yellow\.50: #fdf6e7; /* Experimental (DS-023). Chromatic primitive yellow 50, generated in OKLCH from the approved yellow 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.yellow\.100: #f8ebce; /* Experimental (DS-023). Chromatic primitive yellow 100, generated in OKLCH from the approved yellow 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.yellow\.200: #f6dea9; /* Experimental (DS-023). Chromatic primitive yellow 200, generated in OKLCH from the approved yellow 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.yellow\.300: #f3cf7d; /* Experimental (DS-023). Chromatic primitive yellow 300, generated in OKLCH from the approved yellow 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.yellow\.400: #f0c04d; /* Experimental (DS-023). Chromatic primitive yellow 400, generated in OKLCH from the approved yellow 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.yellow\.500: #eab308; /* Approved base value (DS-022). Chromatic primitive yellow 500, the anchor of the yellow scale. Primitive only: no semantic role is assigned here. */
+  --color\.yellow\.600: #c19300; /* Experimental (DS-023). Chromatic primitive yellow 600, generated in OKLCH from the approved yellow 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.yellow\.700: #957100; /* Experimental (DS-023). Chromatic primitive yellow 700, generated in OKLCH from the approved yellow 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.yellow\.800: #6c5100; /* Experimental (DS-023). Chromatic primitive yellow 800, generated in OKLCH from the approved yellow 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.yellow\.900: #453200; /* Experimental (DS-023). Chromatic primitive yellow 900, generated in OKLCH from the approved yellow 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.yellow\.950: #1e1400; /* Experimental (DS-023). Chromatic primitive yellow 950, generated in OKLCH from the approved yellow 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.green\.50: #edfbf2; /* Experimental (DS-023). Chromatic primitive green 50, generated in OKLCH from the approved green 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.green\.100: #d0eada; /* Experimental (DS-023). Chromatic primitive green 100, generated in OKLCH from the approved green 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.green\.200: #aad9bd; /* Experimental (DS-023). Chromatic primitive green 200, generated in OKLCH from the approved green 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.green\.300: #7ec79e; /* Experimental (DS-023). Chromatic primitive green 300, generated in OKLCH from the approved green 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.green\.400: #50b683; /* Experimental (DS-023). Chromatic primitive green 400, generated in OKLCH from the approved green 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.green\.500: #16a36a; /* Approved base value (DS-022). Chromatic primitive green 500, the anchor of the green scale. Primitive only: no semantic role is assigned here. */
+  --color\.green\.600: #008957; /* Experimental (DS-023). Chromatic primitive green 600, generated in OKLCH from the approved green 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.green\.700: #006c44; /* Experimental (DS-023). Chromatic primitive green 700, generated in OKLCH from the approved green 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.green\.800: #005031; /* Experimental (DS-023). Chromatic primitive green 800, generated in OKLCH from the approved green 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.green\.900: #003720; /* Experimental (DS-023). Chromatic primitive green 900, generated in OKLCH from the approved green 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.green\.950: #001c0e; /* Experimental (DS-023). Chromatic primitive green 950, generated in OKLCH from the approved green 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.mint\.50: #ecfaf7; /* Experimental (DS-023). Chromatic primitive mint 50, generated in OKLCH from the approved mint 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.mint\.100: #d2ede8; /* Experimental (DS-023). Chromatic primitive mint 100, generated in OKLCH from the approved mint 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.mint\.200: #aee0d7; /* Experimental (DS-023). Chromatic primitive mint 200, generated in OKLCH from the approved mint 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.mint\.300: #84d2c4; /* Experimental (DS-023). Chromatic primitive mint 300, generated in OKLCH from the approved mint 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.mint\.400: #58c4b4; /* Experimental (DS-023). Chromatic primitive mint 400, generated in OKLCH from the approved mint 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.mint\.500: #24b5a3; /* Approved base value (DS-022). Chromatic primitive mint 500, the anchor of the mint scale. Primitive only: no semantic role is assigned here. */
+  --color\.mint\.600: #009787; /* Experimental (DS-023). Chromatic primitive mint 600, generated in OKLCH from the approved mint 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.mint\.700: #007669; /* Experimental (DS-023). Chromatic primitive mint 700, generated in OKLCH from the approved mint 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.mint\.800: #00574d; /* Experimental (DS-023). Chromatic primitive mint 800, generated in OKLCH from the approved mint 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.mint\.900: #003932; /* Experimental (DS-023). Chromatic primitive mint 900, generated in OKLCH from the approved mint 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.mint\.950: #001b17; /* Experimental (DS-023). Chromatic primitive mint 950, generated in OKLCH from the approved mint 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.teal\.50: #edfafb; /* Experimental (DS-023). Chromatic primitive teal 50, generated in OKLCH from the approved teal 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.teal\.100: #d0e8ea; /* Experimental (DS-023). Chromatic primitive teal 100, generated in OKLCH from the approved teal 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.teal\.200: #abd6db; /* Experimental (DS-023). Chromatic primitive teal 200, generated in OKLCH from the approved teal 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.teal\.300: #7fc2c9; /* Experimental (DS-023). Chromatic primitive teal 300, generated in OKLCH from the approved teal 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.teal\.400: #53b0ba; /* Experimental (DS-023). Chromatic primitive teal 400, generated in OKLCH from the approved teal 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.teal\.500: #219da8; /* Approved base value (DS-022). Chromatic primitive teal 500, the anchor of the teal scale. Primitive only: no semantic role is assigned here. */
+  --color\.teal\.600: #00848e; /* Experimental (DS-023). Chromatic primitive teal 600, generated in OKLCH from the approved teal 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.teal\.700: #006870; /* Experimental (DS-023). Chromatic primitive teal 700, generated in OKLCH from the approved teal 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.teal\.800: #004d53; /* Experimental (DS-023). Chromatic primitive teal 800, generated in OKLCH from the approved teal 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.teal\.900: #003439; /* Experimental (DS-023). Chromatic primitive teal 900, generated in OKLCH from the approved teal 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.teal\.950: #001a1d; /* Experimental (DS-023). Chromatic primitive teal 950, generated in OKLCH from the approved teal 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.cyan\.50: #edf9ff; /* Experimental (DS-023). Chromatic primitive cyan 50, generated in OKLCH from the approved cyan 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.cyan\.100: #d3ebf6; /* Experimental (DS-023). Chromatic primitive cyan 100, generated in OKLCH from the approved cyan 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.cyan\.200: #b0dcef; /* Experimental (DS-023). Chromatic primitive cyan 200, generated in OKLCH from the approved cyan 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.cyan\.300: #88cbe8; /* Experimental (DS-023). Chromatic primitive cyan 300, generated in OKLCH from the approved cyan 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.cyan\.400: #5fbce1; /* Experimental (DS-023). Chromatic primitive cyan 400, generated in OKLCH from the approved cyan 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.cyan\.500: #36acd6; /* Approved base value (DS-022). Chromatic primitive cyan 500, the anchor of the cyan scale. Primitive only: no semantic role is assigned here. */
+  --color\.cyan\.600: #1290b7; /* Experimental (DS-023). Chromatic primitive cyan 600, generated in OKLCH from the approved cyan 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.cyan\.700: #007091; /* Experimental (DS-023). Chromatic primitive cyan 700, generated in OKLCH from the approved cyan 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.cyan\.800: #00526b; /* Experimental (DS-023). Chromatic primitive cyan 800, generated in OKLCH from the approved cyan 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.cyan\.900: #003647; /* Experimental (DS-023). Chromatic primitive cyan 900, generated in OKLCH from the approved cyan 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.cyan\.950: #001923; /* Experimental (DS-023). Chromatic primitive cyan 950, generated in OKLCH from the approved cyan 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.blue\.50: #f2f7ff; /* Experimental (DS-023). Chromatic primitive blue 50, generated in OKLCH from the approved blue 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.blue\.100: #cfe1fc; /* Experimental (DS-023). Chromatic primitive blue 100, generated in OKLCH from the approved blue 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.blue\.200: #a8c8f8; /* Experimental (DS-023). Chromatic primitive blue 200, generated in OKLCH from the approved blue 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.blue\.300: #7eacf3; /* Experimental (DS-023). Chromatic primitive blue 300, generated in OKLCH from the approved blue 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.blue\.400: #5792ec; /* Experimental (DS-023). Chromatic primitive blue 400, generated in OKLCH from the approved blue 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.blue\.500: #3478de; /* Approved base value (DS-022). Chromatic primitive blue 500, the anchor of the blue scale. Primitive only: no semantic role is assigned here. */
+  --color\.blue\.600: #2263c3; /* Experimental (DS-023). Chromatic primitive blue 600, generated in OKLCH from the approved blue 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.blue\.700: #144ea1; /* Experimental (DS-023). Chromatic primitive blue 700, generated in OKLCH from the approved blue 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.blue\.800: #0c3a7c; /* Experimental (DS-023). Chromatic primitive blue 800, generated in OKLCH from the approved blue 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.blue\.900: #052759; /* Experimental (DS-023). Chromatic primitive blue 900, generated in OKLCH from the approved blue 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.blue\.950: #011436; /* Experimental (DS-023). Chromatic primitive blue 950, generated in OKLCH from the approved blue 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.indigo\.50: #f5f6ff; /* Experimental (DS-023). Chromatic primitive indigo 50, generated in OKLCH from the approved indigo 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.indigo\.100: #d7dbfd; /* Experimental (DS-023). Chromatic primitive indigo 100, generated in OKLCH from the approved indigo 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.indigo\.200: #b8bcf9; /* Experimental (DS-023). Chromatic primitive indigo 200, generated in OKLCH from the approved indigo 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.indigo\.300: #979af2; /* Experimental (DS-023). Chromatic primitive indigo 300, generated in OKLCH from the approved indigo 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.indigo\.400: #7b7aeb; /* Experimental (DS-023). Chromatic primitive indigo 400, generated in OKLCH from the approved indigo 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.indigo\.500: #635bdb; /* Approved base value (DS-022). Chromatic primitive indigo 500, the anchor of the indigo scale. Primitive only: no semantic role is assigned here. */
+  --color\.indigo\.600: #5349c2; /* Experimental (DS-023). Chromatic primitive indigo 600, generated in OKLCH from the approved indigo 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.indigo\.700: #4238a1; /* Experimental (DS-023). Chromatic primitive indigo 700, generated in OKLCH from the approved indigo 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.indigo\.800: #31297d; /* Experimental (DS-023). Chromatic primitive indigo 800, generated in OKLCH from the approved indigo 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.indigo\.900: #221c5b; /* Experimental (DS-023). Chromatic primitive indigo 900, generated in OKLCH from the approved indigo 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.indigo\.950: #120e38; /* Experimental (DS-023). Chromatic primitive indigo 950, generated in OKLCH from the approved indigo 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.purple\.50: #f8f5ff; /* Experimental (DS-023). Chromatic primitive purple 50, generated in OKLCH from the approved purple 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.purple\.100: #e5dbfa; /* Experimental (DS-023). Chromatic primitive purple 100, generated in OKLCH from the approved purple 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.purple\.200: #d1bef5; /* Experimental (DS-023). Chromatic primitive purple 200, generated in OKLCH from the approved purple 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.purple\.300: #bc9ded; /* Experimental (DS-023). Chromatic primitive purple 300, generated in OKLCH from the approved purple 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.purple\.400: #a97fe6; /* Experimental (DS-023). Chromatic primitive purple 400, generated in OKLCH from the approved purple 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.purple\.500: #9563d8; /* Approved base value (DS-022). Chromatic primitive purple 500, the anchor of the purple scale. Primitive only: no semantic role is assigned here. */
+  --color\.purple\.600: #7f4ebc; /* Experimental (DS-023). Chromatic primitive purple 600, generated in OKLCH from the approved purple 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.purple\.700: #653b9a; /* Experimental (DS-023). Chromatic primitive purple 700, generated in OKLCH from the approved purple 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.purple\.800: #4c2a76; /* Experimental (DS-023). Chromatic primitive purple 800, generated in OKLCH from the approved purple 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.purple\.900: #341b54; /* Experimental (DS-023). Chromatic primitive purple 900, generated in OKLCH from the approved purple 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.purple\.950: #1c0b31; /* Experimental (DS-023). Chromatic primitive purple 950, generated in OKLCH from the approved purple 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.brown\.50: #fbf5f1; /* Experimental (DS-023). Chromatic primitive brown 50, generated in OKLCH from the approved brown 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.brown\.100: #ebe0d8; /* Experimental (DS-023). Chromatic primitive brown 100, generated in OKLCH from the approved brown 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.brown\.200: #dbc8b9; /* Experimental (DS-023). Chromatic primitive brown 200, generated in OKLCH from the approved brown 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.brown\.300: #caae98; /* Experimental (DS-023). Chromatic primitive brown 300, generated in OKLCH from the approved brown 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.brown\.400: #ba967b; /* Experimental (DS-023). Chromatic primitive brown 400, generated in OKLCH from the approved brown 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.brown\.500: #a88061; /* Approved base value (DS-022). Chromatic primitive brown 500, the anchor of the brown scale. Primitive only: no semantic role is assigned here. */
+  --color\.brown\.600: #8f6a4d; /* Experimental (DS-023). Chromatic primitive brown 600, generated in OKLCH from the approved brown 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.brown\.700: #725239; /* Experimental (DS-023). Chromatic primitive brown 700, generated in OKLCH from the approved brown 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.brown\.800: #563c28; /* Experimental (DS-023). Chromatic primitive brown 800, generated in OKLCH from the approved brown 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.brown\.900: #3b2819; /* Experimental (DS-023). Chromatic primitive brown 900, generated in OKLCH from the approved brown 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.brown\.950: #1f1309; /* Experimental (DS-023). Chromatic primitive brown 950, generated in OKLCH from the approved brown 500 base with explicit sRGB gamut mapping (chroma reduced at fixed lightness and hue). Primitive only: no semantic role is assigned here. */
+  --color\.feedback\.error\.fg: var(--color\.crimson\.600); /* Experimental (DS-024). Error foreground (text and icons on the neutral surfaces). Light: color.crimson.600. Dark: color.crimson.400. Base association crimson; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.error\.bg\.subtle: var(--color\.crimson\.50); /* Experimental (DS-024). Error subtle background (alert banners, subtle tags). Light: color.crimson.50. Dark: color.crimson.950. Base association crimson; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.error\.border: var(--color\.crimson\.500); /* Experimental (DS-024). Error border (inputs and alerts). Light: color.crimson.500. Dark: color.crimson.500. Base association crimson; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.error\.bg\.solid: var(--color\.crimson\.500); /* Experimental (DS-024). Error solid background (solid tags, filled badges). Light: color.crimson.500. Dark: color.crimson.500. Base association crimson; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.error\.fg\.on-solid: var(--color\.neutral\.0); /* Experimental (DS-024). Error content on bg.solid. Light: color.neutral.0. Dark: color.neutral.0. Base association crimson; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.error\.indicator: var(--color\.crimson\.500); /* Experimental (DS-024). Error status indicator (dots, icons, meaningful graphic marks). Light: color.crimson.500. Dark: color.crimson.400. Base association crimson; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.success\.fg: var(--color\.green\.700); /* Experimental (DS-024). Success foreground (text and icons on the neutral surfaces). Light: color.green.700. Dark: color.green.400. Base association green; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.success\.bg\.subtle: var(--color\.green\.50); /* Experimental (DS-024). Success subtle background (alert banners, subtle tags). Light: color.green.50. Dark: color.green.950. Base association green; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.success\.border: var(--color\.green\.600); /* Experimental (DS-024). Success border (inputs and alerts). Light: color.green.600. Dark: color.green.600. Base association green; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.success\.bg\.solid: var(--color\.green\.700); /* Experimental (DS-024). Success solid background (solid tags, filled badges). Light: color.green.700. Dark: color.green.500. Base association green; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.success\.fg\.on-solid: var(--color\.neutral\.0); /* Experimental (DS-024). Success content on bg.solid. Light: color.neutral.0. Dark: color.neutral.950. Base association green; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.success\.indicator: var(--color\.green\.600); /* Experimental (DS-024). Success status indicator (dots, icons, meaningful graphic marks). Light: color.green.600. Dark: color.green.400. Base association green; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.warning\.fg: var(--color\.yellow\.800); /* Experimental (DS-024). Warning foreground (text and icons on the neutral surfaces). Light: color.yellow.800. Dark: color.yellow.400. Base association yellow; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.warning\.bg\.subtle: var(--color\.yellow\.50); /* Experimental (DS-024). Warning subtle background (alert banners, subtle tags). Light: color.yellow.50. Dark: color.yellow.950. Base association yellow; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.warning\.border: var(--color\.yellow\.700); /* Experimental (DS-024). Warning border (inputs and alerts). Light: color.yellow.700. Dark: color.yellow.600. Base association yellow; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.warning\.bg\.solid: var(--color\.yellow\.500); /* Experimental (DS-024). Warning solid background (solid tags, filled badges). Light: color.yellow.500. Dark: color.yellow.500. Base association yellow; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.warning\.fg\.on-solid: var(--color\.neutral\.950); /* Experimental (DS-024). Warning content on bg.solid. Light: color.neutral.950. Dark: color.neutral.950. Base association yellow; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.warning\.indicator: var(--color\.yellow\.700); /* Experimental (DS-024). Warning status indicator (dots, icons, meaningful graphic marks). Light: color.yellow.700. Dark: color.yellow.400. Base association yellow; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.info\.fg: var(--color\.blue\.600); /* Experimental (DS-024). Information foreground (text and icons on the neutral surfaces). Light: color.blue.600. Dark: color.blue.400. Base association blue; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.info\.bg\.subtle: var(--color\.blue\.50); /* Experimental (DS-024). Information subtle background (alert banners, subtle tags). Light: color.blue.50. Dark: color.blue.950. Base association blue; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.info\.border: var(--color\.blue\.500); /* Experimental (DS-024). Information border (inputs and alerts). Light: color.blue.500. Dark: color.blue.500. Base association blue; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.info\.bg\.solid: var(--color\.blue\.600); /* Experimental (DS-024). Information solid background (solid tags, filled badges). Light: color.blue.600. Dark: color.blue.600. Base association blue; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.info\.fg\.on-solid: var(--color\.neutral\.0); /* Experimental (DS-024). Information content on bg.solid. Light: color.neutral.0. Dark: color.neutral.0. Base association blue; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.feedback\.info\.indicator: var(--color\.blue\.500); /* Experimental (DS-024). Information status indicator (dots, icons, meaningful graphic marks). Light: color.blue.500. Dark: color.blue.400. Base association blue; the shade is chosen by measured contrast per theme, not fixed at 500. Never the only signal: pair with text or an icon. Not an approved foundation. */
+  --color\.category\.crimson\.default: var(--color\.crimson\.500); /* Experimental (DS-025). Crimson category default fill. Light: color.crimson.500. Dark: color.crimson.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. Crimson is also the functional Error foundation: as a category color it must not communicate urgency, error or severity (DS-034). */
+  --color\.category\.crimson\.fg: var(--color\.crimson\.700); /* Experimental (DS-025). Crimson category foreground (text and icons). Light: color.crimson.700. Dark: color.crimson.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. Crimson is also the functional Error foundation: as a category color it must not communicate urgency, error or severity (DS-034). */
+  --color\.category\.crimson\.bg\.subtle: var(--color\.crimson\.50); /* Experimental (DS-025). Crimson category subtle background. Light: color.crimson.50. Dark: color.crimson.950. Non-semantic: carries no permanent business meaning and never replaces feedback colors. Crimson is also the functional Error foundation: as a category color it must not communicate urgency, error or severity (DS-034). */
+  --color\.category\.crimson\.border: var(--color\.crimson\.500); /* Experimental (DS-025). Crimson category border. Light: color.crimson.500. Dark: color.crimson.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. Crimson is also the functional Error foundation: as a category color it must not communicate urgency, error or severity (DS-034). */
+  --color\.category\.crimson\.data: var(--color\.crimson\.600); /* Experimental (DS-025). Crimson category data mark (chart series, bars, segments). Light: color.crimson.600. Dark: color.crimson.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. Crimson is also the functional Error foundation: as a category color it must not communicate urgency, error or severity (DS-034). */
+  --color\.category\.orange\.default: var(--color\.orange\.500); /* Experimental (DS-025). Orange category default fill. Light: color.orange.500. Dark: color.orange.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.orange\.fg: var(--color\.orange\.700); /* Experimental (DS-025). Orange category foreground (text and icons). Light: color.orange.700. Dark: color.orange.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.orange\.bg\.subtle: var(--color\.orange\.50); /* Experimental (DS-025). Orange category subtle background. Light: color.orange.50. Dark: color.orange.950. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.orange\.border: var(--color\.orange\.600); /* Experimental (DS-025). Orange category border. Light: color.orange.600. Dark: color.orange.600. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.orange\.data: var(--color\.orange\.600); /* Experimental (DS-025). Orange category data mark (chart series, bars, segments). Light: color.orange.600. Dark: color.orange.300. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.yellow\.default: var(--color\.yellow\.500); /* Experimental (DS-025). Yellow category default fill. Light: color.yellow.500. Dark: color.yellow.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.yellow\.fg: var(--color\.yellow\.800); /* Experimental (DS-025). Yellow category foreground (text and icons). Light: color.yellow.800. Dark: color.yellow.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.yellow\.bg\.subtle: var(--color\.yellow\.50); /* Experimental (DS-025). Yellow category subtle background. Light: color.yellow.50. Dark: color.yellow.950. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.yellow\.border: var(--color\.yellow\.700); /* Experimental (DS-025). Yellow category border. Light: color.yellow.700. Dark: color.yellow.600. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.yellow\.data: var(--color\.yellow\.800); /* Experimental (DS-025). Yellow category data mark (chart series, bars, segments). Light: color.yellow.800. Dark: color.yellow.600. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.green\.default: var(--color\.green\.500); /* Experimental (DS-025). Green category default fill. Light: color.green.500. Dark: color.green.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.green\.fg: var(--color\.green\.700); /* Experimental (DS-025). Green category foreground (text and icons). Light: color.green.700. Dark: color.green.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.green\.bg\.subtle: var(--color\.green\.50); /* Experimental (DS-025). Green category subtle background. Light: color.green.50. Dark: color.green.950. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.green\.border: var(--color\.green\.600); /* Experimental (DS-025). Green category border. Light: color.green.600. Dark: color.green.600. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.green\.data: var(--color\.green\.700); /* Experimental (DS-025). Green category data mark (chart series, bars, segments). Light: color.green.700. Dark: color.green.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.mint\.default: var(--color\.mint\.500); /* Experimental (DS-025). Mint category default fill. Light: color.mint.500. Dark: color.mint.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.mint\.fg: var(--color\.mint\.700); /* Experimental (DS-025). Mint category foreground (text and icons). Light: color.mint.700. Dark: color.mint.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.mint\.bg\.subtle: var(--color\.mint\.50); /* Experimental (DS-025). Mint category subtle background. Light: color.mint.50. Dark: color.mint.950. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.mint\.border: var(--color\.mint\.600); /* Experimental (DS-025). Mint category border. Light: color.mint.600. Dark: color.mint.600. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.mint\.data: var(--color\.mint\.600); /* Experimental (DS-025). Mint category data mark (chart series, bars, segments). Light: color.mint.600. Dark: color.mint.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.teal\.default: var(--color\.teal\.500); /* Experimental (DS-025). Teal category default fill. Light: color.teal.500. Dark: color.teal.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.teal\.fg: var(--color\.teal\.700); /* Experimental (DS-025). Teal category foreground (text and icons). Light: color.teal.700. Dark: color.teal.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.teal\.bg\.subtle: var(--color\.teal\.50); /* Experimental (DS-025). Teal category subtle background. Light: color.teal.50. Dark: color.teal.950. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.teal\.border: var(--color\.teal\.600); /* Experimental (DS-025). Teal category border. Light: color.teal.600. Dark: color.teal.600. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.teal\.data: var(--color\.teal\.600); /* Experimental (DS-025). Teal category data mark (chart series, bars, segments). Light: color.teal.600. Dark: color.teal.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.cyan\.default: var(--color\.cyan\.500); /* Experimental (DS-025). Cyan category default fill. Light: color.cyan.500. Dark: color.cyan.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.cyan\.fg: var(--color\.cyan\.700); /* Experimental (DS-025). Cyan category foreground (text and icons). Light: color.cyan.700. Dark: color.cyan.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.cyan\.bg\.subtle: var(--color\.cyan\.50); /* Experimental (DS-025). Cyan category subtle background. Light: color.cyan.50. Dark: color.cyan.950. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.cyan\.border: var(--color\.cyan\.600); /* Experimental (DS-025). Cyan category border. Light: color.cyan.600. Dark: color.cyan.600. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.cyan\.data: var(--color\.cyan\.600); /* Experimental (DS-025). Cyan category data mark (chart series, bars, segments). Light: color.cyan.600. Dark: color.cyan.300. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.blue\.default: var(--color\.blue\.500); /* Experimental (DS-025). Blue category default fill. Light: color.blue.500. Dark: color.blue.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.blue\.fg: var(--color\.blue\.700); /* Experimental (DS-025). Blue category foreground (text and icons). Light: color.blue.700. Dark: color.blue.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.blue\.bg\.subtle: var(--color\.blue\.50); /* Experimental (DS-025). Blue category subtle background. Light: color.blue.50. Dark: color.blue.950. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.blue\.border: var(--color\.blue\.500); /* Experimental (DS-025). Blue category border. Light: color.blue.500. Dark: color.blue.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.blue\.data: var(--color\.blue\.600); /* Experimental (DS-025). Blue category data mark (chart series, bars, segments). Light: color.blue.600. Dark: color.blue.300. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.indigo\.default: var(--color\.indigo\.500); /* Experimental (DS-025). Indigo category default fill. Light: color.indigo.500. Dark: color.indigo.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.indigo\.fg: var(--color\.indigo\.700); /* Experimental (DS-025). Indigo category foreground (text and icons). Light: color.indigo.700. Dark: color.indigo.300. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.indigo\.bg\.subtle: var(--color\.indigo\.50); /* Experimental (DS-025). Indigo category subtle background. Light: color.indigo.50. Dark: color.indigo.950. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.indigo\.border: var(--color\.indigo\.500); /* Experimental (DS-025). Indigo category border. Light: color.indigo.500. Dark: color.indigo.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.indigo\.data: var(--color\.indigo\.500); /* Experimental (DS-025). Indigo category data mark (chart series, bars, segments). Light: color.indigo.500. Dark: color.indigo.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.purple\.default: var(--color\.purple\.500); /* Experimental (DS-025). Purple category default fill. Light: color.purple.500. Dark: color.purple.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.purple\.fg: var(--color\.purple\.700); /* Experimental (DS-025). Purple category foreground (text and icons). Light: color.purple.700. Dark: color.purple.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.purple\.bg\.subtle: var(--color\.purple\.50); /* Experimental (DS-025). Purple category subtle background. Light: color.purple.50. Dark: color.purple.950. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.purple\.border: var(--color\.purple\.500); /* Experimental (DS-025). Purple category border. Light: color.purple.500. Dark: color.purple.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.purple\.data: var(--color\.purple\.700); /* Experimental (DS-025). Purple category data mark (chart series, bars, segments). Light: color.purple.700. Dark: color.purple.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.brown\.default: var(--color\.brown\.500); /* Experimental (DS-025). Brown category default fill. Light: color.brown.500. Dark: color.brown.500. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.brown\.fg: var(--color\.brown\.700); /* Experimental (DS-025). Brown category foreground (text and icons). Light: color.brown.700. Dark: color.brown.400. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.brown\.bg\.subtle: var(--color\.brown\.50); /* Experimental (DS-025). Brown category subtle background. Light: color.brown.50. Dark: color.brown.950. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.brown\.border: var(--color\.brown\.500); /* Experimental (DS-025). Brown category border. Light: color.brown.500. Dark: color.brown.600. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.category\.brown\.data: var(--color\.brown\.500); /* Experimental (DS-025). Brown category data mark (chart series, bars, segments). Light: color.brown.500. Dark: color.brown.300. Non-semantic: carries no permanent business meaning and never replaces feedback colors. */
+  --color\.data\.categorical\.1: var(--color\.category\.blue\.data); /* Experimental (DS-026). Categorical series 1 of 8 (initial sequence Blue, Orange, Purple, Green, Crimson, Cyan, Yellow, Brown, refined by measured contrast and color vision deficiency simulation). Alias of color.category.blue.data. Always pair with labels, markers or patterns; color alone is not enough. */
+  --color\.data\.categorical\.2: var(--color\.category\.orange\.data); /* Experimental (DS-026). Categorical series 2 of 8 (initial sequence Blue, Orange, Purple, Green, Crimson, Cyan, Yellow, Brown, refined by measured contrast and color vision deficiency simulation). Alias of color.category.orange.data. Always pair with labels, markers or patterns; color alone is not enough. */
+  --color\.data\.categorical\.3: var(--color\.category\.purple\.data); /* Experimental (DS-026). Categorical series 3 of 8 (initial sequence Blue, Orange, Purple, Green, Crimson, Cyan, Yellow, Brown, refined by measured contrast and color vision deficiency simulation). Alias of color.category.purple.data. Always pair with labels, markers or patterns; color alone is not enough. */
+  --color\.data\.categorical\.4: var(--color\.category\.green\.data); /* Experimental (DS-026). Categorical series 4 of 8 (initial sequence Blue, Orange, Purple, Green, Crimson, Cyan, Yellow, Brown, refined by measured contrast and color vision deficiency simulation). Alias of color.category.green.data. Always pair with labels, markers or patterns; color alone is not enough. */
+  --color\.data\.categorical\.5: var(--color\.category\.crimson\.data); /* Experimental (DS-026). Categorical series 5 of 8 (initial sequence Blue, Orange, Purple, Green, Crimson, Cyan, Yellow, Brown, refined by measured contrast and color vision deficiency simulation). Alias of color.category.crimson.data. Always pair with labels, markers or patterns; color alone is not enough. */
+  --color\.data\.categorical\.6: var(--color\.category\.cyan\.data); /* Experimental (DS-026). Categorical series 6 of 8 (initial sequence Blue, Orange, Purple, Green, Crimson, Cyan, Yellow, Brown, refined by measured contrast and color vision deficiency simulation). Alias of color.category.cyan.data. Always pair with labels, markers or patterns; color alone is not enough. */
+  --color\.data\.categorical\.7: var(--color\.category\.yellow\.data); /* Experimental (DS-026). Categorical series 7 of 8 (initial sequence Blue, Orange, Purple, Green, Crimson, Cyan, Yellow, Brown, refined by measured contrast and color vision deficiency simulation). Alias of color.category.yellow.data. Always pair with labels, markers or patterns; color alone is not enough. */
+  --color\.data\.categorical\.8: var(--color\.category\.brown\.data); /* Experimental (DS-026). Categorical series 8 of 8 (initial sequence Blue, Orange, Purple, Green, Crimson, Cyan, Yellow, Brown, refined by measured contrast and color vision deficiency simulation). Alias of color.category.brown.data. Always pair with labels, markers or patterns; color alone is not enough. */
+  --color\.data\.sequential\.1: var(--color\.blue\.100); /* Experimental (DS-026). Sequential step 1 of 7, single family (Blue): low to high values, ordered by lightness. Light runs 100, Dark runs 900 so that a higher value is always the more prominent step. Use another chromatic family by taking the same shade steps. Values need labels or direct values; the lowest steps sit close to the surface. */
+  --color\.data\.sequential\.2: var(--color\.blue\.200); /* Experimental (DS-026). Sequential step 2 of 7, single family (Blue): low to high values, ordered by lightness. Light runs 200, Dark runs 800 so that a higher value is always the more prominent step. Use another chromatic family by taking the same shade steps. Values need labels or direct values; the lowest steps sit close to the surface. */
+  --color\.data\.sequential\.3: var(--color\.blue\.300); /* Experimental (DS-026). Sequential step 3 of 7, single family (Blue): low to high values, ordered by lightness. Light runs 300, Dark runs 700 so that a higher value is always the more prominent step. Use another chromatic family by taking the same shade steps. Values need labels or direct values; the lowest steps sit close to the surface. */
+  --color\.data\.sequential\.4: var(--color\.blue\.400); /* Experimental (DS-026). Sequential step 4 of 7, single family (Blue): low to high values, ordered by lightness. Light runs 400, Dark runs 600 so that a higher value is always the more prominent step. Use another chromatic family by taking the same shade steps. Values need labels or direct values; the lowest steps sit close to the surface. */
+  --color\.data\.sequential\.5: var(--color\.blue\.500); /* Experimental (DS-026). Sequential step 5 of 7, single family (Blue): low to high values, ordered by lightness. Light runs 500, Dark runs 500 so that a higher value is always the more prominent step. Use another chromatic family by taking the same shade steps. Values need labels or direct values; the lowest steps sit close to the surface. */
+  --color\.data\.sequential\.6: var(--color\.blue\.600); /* Experimental (DS-026). Sequential step 6 of 7, single family (Blue): low to high values, ordered by lightness. Light runs 600, Dark runs 400 so that a higher value is always the more prominent step. Use another chromatic family by taking the same shade steps. Values need labels or direct values; the lowest steps sit close to the surface. */
+  --color\.data\.sequential\.7: var(--color\.blue\.700); /* Experimental (DS-026). Sequential step 7 of 7, single family (Blue): low to high values, ordered by lightness. Light runs 700, Dark runs 300 so that a higher value is always the more prominent step. Use another chromatic family by taking the same shade steps. Values need labels or direct values; the lowest steps sit close to the surface. */
+  --color\.data\.diverging\.neg3: var(--color\.blue\.700); /* Experimental (DS-026). Diverging scale step neg3: Blue for the negative side, Orange for the positive side, neutral midpoint. Prominence grows away from the midpoint in both themes. Needs a labelled midpoint and sign; hue alone is not enough. */
+  --color\.data\.diverging\.neg2: var(--color\.blue\.500); /* Experimental (DS-026). Diverging scale step neg2: Blue for the negative side, Orange for the positive side, neutral midpoint. Prominence grows away from the midpoint in both themes. Needs a labelled midpoint and sign; hue alone is not enough. */
+  --color\.data\.diverging\.neg1: var(--color\.blue\.300); /* Experimental (DS-026). Diverging scale step neg1: Blue for the negative side, Orange for the positive side, neutral midpoint. Prominence grows away from the midpoint in both themes. Needs a labelled midpoint and sign; hue alone is not enough. */
+  --color\.data\.diverging\.mid: var(--color\.neutral\.200); /* Experimental (DS-026). Diverging scale step mid: Blue for the negative side, Orange for the positive side, neutral midpoint. Prominence grows away from the midpoint in both themes. Needs a labelled midpoint and sign; hue alone is not enough. */
+  --color\.data\.diverging\.pos1: var(--color\.orange\.500); /* Experimental (DS-026). Diverging scale step pos1: Blue for the negative side, Orange for the positive side, neutral midpoint. Prominence grows away from the midpoint in both themes. Needs a labelled midpoint and sign; hue alone is not enough. */
+  --color\.data\.diverging\.pos2: var(--color\.orange\.700); /* Experimental (DS-026). Diverging scale step pos2: Blue for the negative side, Orange for the positive side, neutral midpoint. Prominence grows away from the midpoint in both themes. Needs a labelled midpoint and sign; hue alone is not enough. */
+  --color\.data\.diverging\.pos3: var(--color\.orange\.800); /* Experimental (DS-026). Diverging scale step pos3: Blue for the negative side, Orange for the positive side, neutral midpoint. Prominence grows away from the midpoint in both themes. Needs a labelled midpoint and sign; hue alone is not enough. */
+}
+[data-theme="dark"] {
+  --color\.background\.default: var(--color\.neutral\.950);
+  --color\.text\.primary: var(--color\.neutral\.50);
+  --color\.surface\.default: var(--color\.neutral\.900);
+  --color\.surface\.muted: var(--color\.neutral\.925);
+  --color\.surface\.raised: var(--color\.neutral\.850);
+  --color\.surface\.inverse: var(--color\.neutral\.100);
+  --color\.text\.secondary: var(--color\.neutral\.400);
+  --color\.text\.disabled: var(--color\.neutral\.600);
+  --color\.text\.inverse: var(--color\.neutral\.950);
+  --color\.border\.subtle: var(--color\.neutral\.750);
+  --color\.border\.control: var(--color\.neutral\.500);
+  --color\.action\.primary\.bg: var(--color\.neutral\.50);
+  --color\.action\.primary\.bg\.hover: var(--color\.neutral\.200);
+  --color\.action\.primary\.bg\.pressed: var(--color\.neutral\.300);
+  --color\.action\.primary\.fg: var(--color\.neutral\.950);
+  --color\.action\.secondary\.bg: var(--color\.neutral\.750);
+  --color\.action\.secondary\.bg\.hover: var(--color\.neutral\.700);
+  --color\.action\.secondary\.bg\.pressed: var(--color\.neutral\.600);
+  --color\.action\.secondary\.fg: var(--color\.neutral\.50);
+  --color\.control\.checked\.bg: var(--color\.neutral\.50);
+  --color\.control\.checked\.fg: var(--color\.neutral\.950);
+  --color\.focus\.ring: var(--color\.neutral\.50);
+  --color\.link\.fg: var(--color\.neutral\.50);
+  --color\.feedback\.error\.fg: var(--color\.crimson\.400);
+  --color\.feedback\.error\.bg\.subtle: var(--color\.crimson\.950);
+  --color\.feedback\.error\.border: var(--color\.crimson\.500);
+  --color\.feedback\.error\.bg\.solid: var(--color\.crimson\.500);
+  --color\.feedback\.error\.fg\.on-solid: var(--color\.neutral\.0);
+  --color\.feedback\.error\.indicator: var(--color\.crimson\.400);
+  --color\.feedback\.success\.fg: var(--color\.green\.400);
+  --color\.feedback\.success\.bg\.subtle: var(--color\.green\.950);
+  --color\.feedback\.success\.border: var(--color\.green\.600);
+  --color\.feedback\.success\.bg\.solid: var(--color\.green\.500);
+  --color\.feedback\.success\.fg\.on-solid: var(--color\.neutral\.950);
+  --color\.feedback\.success\.indicator: var(--color\.green\.400);
+  --color\.feedback\.warning\.fg: var(--color\.yellow\.400);
+  --color\.feedback\.warning\.bg\.subtle: var(--color\.yellow\.950);
+  --color\.feedback\.warning\.border: var(--color\.yellow\.600);
+  --color\.feedback\.warning\.bg\.solid: var(--color\.yellow\.500);
+  --color\.feedback\.warning\.fg\.on-solid: var(--color\.neutral\.950);
+  --color\.feedback\.warning\.indicator: var(--color\.yellow\.400);
+  --color\.feedback\.info\.fg: var(--color\.blue\.400);
+  --color\.feedback\.info\.bg\.subtle: var(--color\.blue\.950);
+  --color\.feedback\.info\.border: var(--color\.blue\.500);
+  --color\.feedback\.info\.bg\.solid: var(--color\.blue\.600);
+  --color\.feedback\.info\.fg\.on-solid: var(--color\.neutral\.0);
+  --color\.feedback\.info\.indicator: var(--color\.blue\.400);
+  --color\.category\.crimson\.default: var(--color\.crimson\.500);
+  --color\.category\.crimson\.fg: var(--color\.crimson\.400);
+  --color\.category\.crimson\.bg\.subtle: var(--color\.crimson\.950);
+  --color\.category\.crimson\.border: var(--color\.crimson\.500);
+  --color\.category\.crimson\.data: var(--color\.crimson\.500);
+  --color\.category\.orange\.default: var(--color\.orange\.500);
+  --color\.category\.orange\.fg: var(--color\.orange\.400);
+  --color\.category\.orange\.bg\.subtle: var(--color\.orange\.950);
+  --color\.category\.orange\.border: var(--color\.orange\.600);
+  --color\.category\.orange\.data: var(--color\.orange\.300);
+  --color\.category\.yellow\.default: var(--color\.yellow\.500);
+  --color\.category\.yellow\.fg: var(--color\.yellow\.400);
+  --color\.category\.yellow\.bg\.subtle: var(--color\.yellow\.950);
+  --color\.category\.yellow\.border: var(--color\.yellow\.600);
+  --color\.category\.yellow\.data: var(--color\.yellow\.600);
+  --color\.category\.green\.default: var(--color\.green\.500);
+  --color\.category\.green\.fg: var(--color\.green\.400);
+  --color\.category\.green\.bg\.subtle: var(--color\.green\.950);
+  --color\.category\.green\.border: var(--color\.green\.600);
+  --color\.category\.green\.data: var(--color\.green\.500);
+  --color\.category\.mint\.default: var(--color\.mint\.500);
+  --color\.category\.mint\.fg: var(--color\.mint\.400);
+  --color\.category\.mint\.bg\.subtle: var(--color\.mint\.950);
+  --color\.category\.mint\.border: var(--color\.mint\.600);
+  --color\.category\.mint\.data: var(--color\.mint\.400);
+  --color\.category\.teal\.default: var(--color\.teal\.500);
+  --color\.category\.teal\.fg: var(--color\.teal\.400);
+  --color\.category\.teal\.bg\.subtle: var(--color\.teal\.950);
+  --color\.category\.teal\.border: var(--color\.teal\.600);
+  --color\.category\.teal\.data: var(--color\.teal\.400);
+  --color\.category\.cyan\.default: var(--color\.cyan\.500);
+  --color\.category\.cyan\.fg: var(--color\.cyan\.400);
+  --color\.category\.cyan\.bg\.subtle: var(--color\.cyan\.950);
+  --color\.category\.cyan\.border: var(--color\.cyan\.600);
+  --color\.category\.cyan\.data: var(--color\.cyan\.300);
+  --color\.category\.blue\.default: var(--color\.blue\.500);
+  --color\.category\.blue\.fg: var(--color\.blue\.400);
+  --color\.category\.blue\.bg\.subtle: var(--color\.blue\.950);
+  --color\.category\.blue\.border: var(--color\.blue\.500);
+  --color\.category\.blue\.data: var(--color\.blue\.300);
+  --color\.category\.indigo\.default: var(--color\.indigo\.500);
+  --color\.category\.indigo\.fg: var(--color\.indigo\.300);
+  --color\.category\.indigo\.bg\.subtle: var(--color\.indigo\.950);
+  --color\.category\.indigo\.border: var(--color\.indigo\.500);
+  --color\.category\.indigo\.data: var(--color\.indigo\.400);
+  --color\.category\.purple\.default: var(--color\.purple\.500);
+  --color\.category\.purple\.fg: var(--color\.purple\.400);
+  --color\.category\.purple\.bg\.subtle: var(--color\.purple\.950);
+  --color\.category\.purple\.border: var(--color\.purple\.500);
+  --color\.category\.purple\.data: var(--color\.purple\.400);
+  --color\.category\.brown\.default: var(--color\.brown\.500);
+  --color\.category\.brown\.fg: var(--color\.brown\.400);
+  --color\.category\.brown\.bg\.subtle: var(--color\.brown\.950);
+  --color\.category\.brown\.border: var(--color\.brown\.600);
+  --color\.category\.brown\.data: var(--color\.brown\.300);
+  --color\.data\.categorical\.1: var(--color\.category\.blue\.data);
+  --color\.data\.categorical\.2: var(--color\.category\.orange\.data);
+  --color\.data\.categorical\.3: var(--color\.category\.purple\.data);
+  --color\.data\.categorical\.4: var(--color\.category\.green\.data);
+  --color\.data\.categorical\.5: var(--color\.category\.crimson\.data);
+  --color\.data\.categorical\.6: var(--color\.category\.cyan\.data);
+  --color\.data\.categorical\.7: var(--color\.category\.yellow\.data);
+  --color\.data\.categorical\.8: var(--color\.category\.brown\.data);
+  --color\.data\.sequential\.1: var(--color\.blue\.900);
+  --color\.data\.sequential\.2: var(--color\.blue\.800);
+  --color\.data\.sequential\.3: var(--color\.blue\.700);
+  --color\.data\.sequential\.4: var(--color\.blue\.600);
+  --color\.data\.sequential\.5: var(--color\.blue\.500);
+  --color\.data\.sequential\.6: var(--color\.blue\.400);
+  --color\.data\.sequential\.7: var(--color\.blue\.300);
+  --color\.data\.diverging\.neg3: var(--color\.blue\.300);
+  --color\.data\.diverging\.neg2: var(--color\.blue\.500);
+  --color\.data\.diverging\.neg1: var(--color\.blue\.700);
+  --color\.data\.diverging\.mid: var(--color\.neutral\.750);
+  --color\.data\.diverging\.pos1: var(--color\.orange\.800);
+  --color\.data\.diverging\.pos2: var(--color\.orange\.700);
+  --color\.data\.diverging\.pos3: var(--color\.orange\.500);
+}
+:root {
+  --space\.1: 0.25rem; /* Experimental (DS-019). 0.25rem (4px at a 16px root). Tightest step: hairline gaps and tight spacing in dense interfaces. Locker UI references the shared scale; Locker-specific dimensions need hardware validation. A recommended application, not a mandatory value. Not an approved foundation. */
+  --space\.2: 0.5rem; /* Experimental (DS-019). 0.5rem (8px at a 16px root). Icon-to-label gap; gap between adjacent controls (at least this step, so 2px focus rings with a 2px offset do not touch); small inner spacing. Locker UI references the shared scale; Locker-specific dimensions need hardware validation. A recommended application, not a mandatory value. Not an approved foundation. */
+  --space\.3: 0.75rem; /* Experimental (DS-019). 0.75rem (12px at a 16px root). Horizontal padding of small controls; spacing between closely related rows. Locker UI references the shared scale; Locker-specific dimensions need hardware validation. A recommended application, not a mandatory value. Not an approved foundation. */
+  --space\.4: 1rem; /* Experimental (DS-019). 1rem (16px at a 16px root). Horizontal padding of medium and large controls; compact card padding; spacing between related content blocks. Locker UI references the shared scale; Locker-specific dimensions need hardware validation. A recommended application, not a mandatory value. Not an approved foundation. */
+  --space\.6: 1.5rem; /* Experimental (DS-019). 1.5rem (24px at a 16px root). Comfortable card padding; spacing between groups of related content. Locker UI references the shared scale; Locker-specific dimensions need hardware validation. A recommended application, not a mandatory value. Not an approved foundation. */
+  --space\.8: 2rem; /* Experimental (DS-019). 2rem (32px at a 16px root). Section spacing within a page; space around major blocks. Locker UI references the shared scale; Locker-specific dimensions need hardware validation. A recommended application, not a mandatory value. Not an approved foundation. */
+  --space\.12: 3rem; /* Experimental (DS-019). 3rem (48px at a 16px root). Large section spacing, mainly Brand layouts. Locker UI references the shared scale; Locker-specific dimensions need hardware validation. A recommended application, not a mandatory value. Not an approved foundation. */
+  --space\.16: 4rem; /* Experimental (DS-019). 4rem (64px at a 16px root). Largest step: page-level and Brand section spacing. Locker UI references the shared scale; Locker-specific dimensions need hardware validation. A recommended application, not a mandatory value. Not an approved foundation. */
+  --radius\.control\.sm: 8px; /* Experimental (DS-017). Circular-equivalent corner radius for 32px controls (Buttons first). This is the border-radius fallback where corner-shape is unsupported; with squircle geometry it is multiplied by corner.squircle.factor. Consume as var(--radius\.control\.sm, 8px). Theme-independent. Not an approved foundation. */
+  --radius\.control\.md: 10px; /* Experimental (DS-017). Circular-equivalent corner radius for 40px controls (Buttons first). This is the border-radius fallback where corner-shape is unsupported; with squircle geometry it is multiplied by corner.squircle.factor. Consume as var(--radius\.control\.md, 10px). Theme-independent. Not an approved foundation. */
+  --radius\.control\.lg: 12px; /* Experimental (DS-017). Circular-equivalent corner radius for 48px controls (Buttons first). This is the border-radius fallback where corner-shape is unsupported; with squircle geometry it is multiplied by corner.squircle.factor. Consume as var(--radius\.control\.lg, 12px). Theme-independent. Not an approved foundation. */
+  --corner\.shape: squircle; /* Experimental (DS-017). Preferred corner geometry, applied with the corner-shape property only inside @supports (corner-shape: squircle). Opt-in per component, never global. Pills and circles are exempt and stay circular: border-radius 9999px or 50% with corner-shape: round. Consume as var(--corner\.shape, squircle). Supported in Chrome and Edge 139 and later; other browsers keep the circular border-radius. Theme-independent. Not an approved foundation. */
+  --corner\.squircle\.factor: 1.84; /* Experimental Button baseline (DS-017), not a universal rule for every component. Unitless multiplier on a circular-equivalent radius when corner-shape: squircle is active, so the corner keeps the same visible depth as a circular corner (0.2929 divided by 0.1591 gives 1.84). Never apply it to the circular fallback. Components may override it locally. Consume as calc(var(--btn-r) * var(--corner\.squircle\.factor, 1.84)). Theme-independent. Not an approved foundation. */
+  --size\.control\.sm: 2rem; /* Experimental (DS-019). Minimum control height 2rem (32px at a 16px root): compact controls and dense operational interfaces. A minimum, not a fixed height: use min-height and let content expand. Sizing and density are separate: density is a usage guideline, not a token mode. Not an approved foundation. */
+  --size\.control\.md: 2.5rem; /* Experimental (DS-019). Minimum control height 2.5rem (40px at a 16px root): standard Product UI controls. A minimum, not a fixed height: use min-height and let content expand. Below the 44px touch target, so touch use needs a larger hit area. Sizing and density are separate: density is a usage guideline, not a token mode. Not an approved foundation. */
+  --size\.control\.lg: 3rem; /* Experimental (DS-019). Minimum control height 3rem (48px at a 16px root): larger controls and touch-oriented contexts. A minimum, not a fixed height: use min-height and let content expand. Sizing and density are separate: density is a usage guideline, not a token mode. Not an approved foundation. */
+  --size\.target\.min: 1.5rem; /* Experimental (DS-019). Reference threshold 1.5rem (24px at a 16px root): WCAG 2.2 SC 2.5.8 (AA) asks for pointer targets of at least 24 by 24 CSS pixels, subject to its spacing and other exceptions. A reference value, not a recommended default control size, and not proof of compliance by itself. Not an approved foundation. */
+  --size\.target\.touch: 2.75rem; /* Experimental (DS-019). Touch interaction design target 2.75rem (44px at a 16px root). The interactive hit area may be larger than the visual element. Not proof of accessibility compliance by itself. Locker UI needs a separate physical-size assessment in millimetres from real hardware specifications; no Locker-specific control or target size tokens exist yet. Not an approved foundation. */
+  --border\.width\.default: 1px; /* Approved value, Experimental implementation (DS-036, from DS-020). Standard border and separator width: container outlines, dividers, control boundaries at rest. Pair with color.border.subtle (decorative) or color.border.control (identifies a control, 3:1). Component-specific border tokens are deferred to Building Blocks. */
+  --border\.width\.emphasis: 2px; /* Approved value, Experimental implementation (DS-036, from DS-020). Emphasized border width: a deliberately stronger boundary, such as a selected or invalid control. Never the only signal of a state (pair with text, an icon or a shape change). Component-specific use is defined during Building Blocks. */
+  --focus\.ring\.width: 2px; /* Approved value, Experimental implementation (DS-036, from DS-020). Width of the focus indicator, applied as `outline-width` on :focus-visible. Separate from the control border; never replaces it. Color: color.focus.ring. */
+  --focus\.ring\.offset: 2px; /* Approved value, Experimental implementation (DS-036, from DS-020). Gap between the control edge and the focus indicator, applied as `outline-offset`. Required: without the offset color.focus.ring has 1.00:1 contrast against primary and checked fills. Needs clipping, overflow, forced-colors and squircle (DS-017) validation in real components. */
+  --font-ui: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --text-product-h1: 600 2rem/2.5rem var(--font-ui); /* Experimental (DS-018). Top-level heading. Product UI: Inter SemiBold 600, 2rem / 2.5rem (32px / 40px at the default root size), tracking 0em. Inter headings use 0em tracking because optical sizing already tightens the spacing. Rem units: scales with the user default text size, so keep the root at 100%. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Product/Heading 1, size 32px, line height 40px, letter spacing 0%, optical size 32. Not an approved foundation. */
+  --text-product-h2: 600 1.5rem/2rem var(--font-ui); /* Experimental (DS-018). Section heading. Product UI: Inter SemiBold 600, 1.5rem / 2rem (24px / 32px at the default root size), tracking 0em. Inter headings use 0em tracking because optical sizing already tightens the spacing. Rem units: scales with the user default text size, so keep the root at 100%. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Product/Heading 2, size 24px, line height 32px, letter spacing 0%, optical size 24. Not an approved foundation. */
+  --text-product-h3: 600 1.25rem/1.75rem var(--font-ui); /* Experimental (DS-018). Subsection heading. Product UI: Inter SemiBold 600, 1.25rem / 1.75rem (20px / 28px at the default root size), tracking 0em. Inter headings use 0em tracking because optical sizing already tightens the spacing. Rem units: scales with the user default text size, so keep the root at 100%. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Product/Heading 3, size 20px, line height 28px, letter spacing 0%, optical size 20. Not an approved foundation. */
+  --text-product-body-large: 400 1.125rem/1.75rem var(--font-ui); /* Experimental (DS-018). Lead and emphasised body text. Product UI: Inter Regular 400, 1.125rem / 1.75rem (18px / 28px at the default root size), tracking 0em. Rem units: scales with the user default text size, so keep the root at 100%. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Product/Body Large, size 18px, line height 28px, letter spacing 0%, optical size 18. Not an approved foundation. */
+  --text-product-body: 400 1rem/1.5rem var(--font-ui); /* Experimental (DS-018). Default reading text. Product UI: Inter Regular 400, 1rem / 1.5rem (16px / 24px at the default root size), tracking 0em. Standard density baseline (16px). Rem units: scales with the user default text size, so keep the root at 100%. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Product/Body, size 16px, line height 24px, letter spacing 0%, optical size 16. Not an approved foundation. */
+  --text-product-body-small: 400 0.875rem/1.25rem var(--font-ui); /* Experimental (DS-018). Secondary and dense text. Product UI: Inter Regular 400, 0.875rem / 1.25rem (14px / 20px at the default root size), tracking 0em. Compact density baseline (14px). Rem units: scales with the user default text size, so keep the root at 100%. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Product/Body Small, size 14px, line height 20px, letter spacing 0%, optical size 14. Not an approved foundation. */
+  --text-product-caption: 400 0.75rem/1rem var(--font-ui); /* Experimental (DS-018). Smallest style: non-essential metadata only. Product UI: Inter Regular 400, 0.75rem / 1rem (12px / 16px at the default root size), tracking 0.01em. Rem units: scales with the user default text size, so keep the root at 100%. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Product/Caption, size 12px, line height 16px, letter spacing +1%, optical size 14. Not an approved foundation. */
+  --text-product-label: 500 0.875rem/1.25rem var(--font-ui); /* Experimental (DS-018). Label text for controls. Product UI: Inter Medium 500, 0.875rem / 1.25rem (14px / 20px at the default root size), tracking 0em. Component-level application: Buttons choose Label or Label Large per size and are not automatically identical. Rem units: scales with the user default text size, so keep the root at 100%. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Product/Label, size 14px, line height 20px, letter spacing 0%, optical size 14. Not an approved foundation. */
+  --text-product-label-large: 500 1rem/1.5rem var(--font-ui); /* Experimental (DS-018). Label text for larger controls. Product UI: Inter Medium 500, 1rem / 1.5rem (16px / 24px at the default root size), tracking 0em. Component-level application: Buttons choose Label or Label Large per size and are not automatically identical. Rem units: scales with the user default text size, so keep the root at 100%. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Product/Label Large, size 16px, line height 24px, letter spacing 0%, optical size 16. Not an approved foundation. */
+  --text-locker-h1: 600 36px/44px var(--font-ui); /* Experimental (DS-018). Top-level heading. Locker UI: Inter SemiBold 600, 36px / 44px, tracking 0em. Inter headings use 0em tracking because optical sizing already tightens the spacing. Px units: fixed for viewing distance; sizes are provisional until tested on the panel. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Locker/Heading 1, size 36px, line height 44px, letter spacing 0%, optical size 32. Not an approved foundation. */
+  --text-locker-h2: 600 28px/36px var(--font-ui); /* Experimental (DS-018). Section heading. Locker UI: Inter SemiBold 600, 28px / 36px, tracking 0em. Inter headings use 0em tracking because optical sizing already tightens the spacing. Px units: fixed for viewing distance; sizes are provisional until tested on the panel. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Locker/Heading 2, size 28px, line height 36px, letter spacing 0%, optical size 28. Not an approved foundation. */
+  --text-locker-h3: 600 24px/32px var(--font-ui); /* Experimental (DS-018). Subsection heading. Locker UI: Inter SemiBold 600, 24px / 32px, tracking 0em. Inter headings use 0em tracking because optical sizing already tightens the spacing. Px units: fixed for viewing distance; sizes are provisional until tested on the panel. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Locker/Heading 3, size 24px, line height 32px, letter spacing 0%, optical size 24. Not an approved foundation. */
+  --text-locker-body-large: 400 22px/32px var(--font-ui); /* Experimental (DS-018). Lead and emphasised body text. Locker UI: Inter Regular 400, 22px / 32px, tracking 0em. Px units: fixed for viewing distance; sizes are provisional until tested on the panel. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Locker/Body Large, size 22px, line height 32px, letter spacing 0%, optical size 22. Not an approved foundation. */
+  --text-locker-body: 400 20px/28px var(--font-ui); /* Experimental (DS-018). Default reading text. Locker UI: Inter Regular 400, 20px / 28px, tracking 0em. Px units: fixed for viewing distance; sizes are provisional until tested on the panel. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Locker/Body, size 20px, line height 28px, letter spacing 0%, optical size 20. Not an approved foundation. */
+  --text-locker-body-small: 400 18px/26px var(--font-ui); /* Experimental (DS-018). Secondary and dense text. Locker UI: Inter Regular 400, 18px / 26px, tracking 0em. Px units: fixed for viewing distance; sizes are provisional until tested on the panel. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Locker/Body Small, size 18px, line height 26px, letter spacing 0%, optical size 18. Not an approved foundation. */
+  --text-locker-caption: 400 16px/24px var(--font-ui); /* Experimental (DS-018). Smallest style: non-essential metadata only. Locker UI: Inter Regular 400, 16px / 24px, tracking 0.01em. Px units: fixed for viewing distance; sizes are provisional until tested on the panel. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Locker/Caption, size 16px, line height 24px, letter spacing +1%, optical size 16. Not an approved foundation. */
+  --text-locker-label: 500 18px/26px var(--font-ui); /* Experimental (DS-018). Label text for controls. Locker UI: Inter Medium 500, 18px / 26px, tracking 0em. Component-level application: Buttons choose Label or Label Large per size and are not automatically identical. Px units: fixed for viewing distance; sizes are provisional until tested on the panel. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Locker/Label, size 18px, line height 26px, letter spacing 0%, optical size 18. Not an approved foundation. */
+  --text-brand-body-large: 400 1.25rem/1.875rem var(--font-ui); /* Experimental (DS-018). Lead and emphasised body text. Brand: Inter Regular 400, 1.25rem / 1.875rem (20px / 30px at the default root size), tracking 0em. The 20/30 pair keeps the intended 1.5 line-height ratio, off the 4px grid by decision. Rem units. Brand Display and Brand headings (PP Telegraf) are deferred. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Brand/Body Large, size 20px, line height 30px, letter spacing 0%, optical size 20. Not an approved foundation. */
+  --text-brand-body: 400 1.125rem/1.75rem var(--font-ui); /* Experimental (DS-018). Default reading text. Brand: Inter Regular 400, 1.125rem / 1.75rem (18px / 28px at the default root size), tracking 0em. Rem units. Brand Display and Brand headings (PP Telegraf) are deferred. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Brand/Body, size 18px, line height 28px, letter spacing 0%, optical size 18. Not an approved foundation. */
+  --text-brand-body-small: 400 1rem/1.5rem var(--font-ui); /* Experimental (DS-018). Secondary and dense text. Brand: Inter Regular 400, 1rem / 1.5rem (16px / 24px at the default root size), tracking 0em. Rem units. Brand Display and Brand headings (PP Telegraf) are deferred. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Brand/Body Small, size 16px, line height 24px, letter spacing 0%, optical size 16. Not an approved foundation. */
+  --text-brand-caption: 400 0.875rem/1.25rem var(--font-ui); /* Experimental (DS-018). Smallest style: non-essential metadata only. Brand: Inter Regular 400, 0.875rem / 1.25rem (14px / 20px at the default root size), tracking 0.01em. Rem units. Brand Display and Brand headings (PP Telegraf) are deferred. Optical sizing: browser auto (opsz follows the font size, clamped to 14 to 32). Figma: style Brand/Caption, size 14px, line height 20px, letter spacing +1%, optical size 14. Not an approved foundation. */
+}
+.product-h1 {
+  font-family: var(--font-ui);
+  font-size: 2rem;
+  line-height: 2.5rem;
+  font-weight: 600;
+  letter-spacing: 0em;
+}
+.product-h2 {
+  font-family: var(--font-ui);
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 600;
+  letter-spacing: 0em;
+}
+.product-h3 {
+  font-family: var(--font-ui);
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 600;
+  letter-spacing: 0em;
+}
+.product-body-large {
+  font-family: var(--font-ui);
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.product-body {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.product-body-small {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.product-caption {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+.product-label {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0em;
+}
+.product-label-large {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0em;
+}
+.locker-h1 {
+  font-family: var(--font-ui);
+  font-size: 36px;
+  line-height: 44px;
+  font-weight: 600;
+  letter-spacing: 0em;
+}
+.locker-h2 {
+  font-family: var(--font-ui);
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 600;
+  letter-spacing: 0em;
+}
+.locker-h3 {
+  font-family: var(--font-ui);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+  letter-spacing: 0em;
+}
+.locker-body-large {
+  font-family: var(--font-ui);
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.locker-body {
+  font-family: var(--font-ui);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.locker-body-small {
+  font-family: var(--font-ui);
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.locker-caption {
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+.locker-label {
+  font-family: var(--font-ui);
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 500;
+  letter-spacing: 0em;
+}
+.brand-body-large {
+  font-family: var(--font-ui);
+  font-size: 1.25rem;
+  line-height: 1.875rem;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.brand-body {
+  font-family: var(--font-ui);
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.brand-body-small {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.brand-caption {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../foundations/typography/fonts/Inter-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
